@@ -1427,5 +1427,23 @@
   "en": "Hunan (Wuping, Zhou Xingfeng)",
   "color": "#6b93e0",
   "kind": "state"
+ },
+ "wang-tiao": {
+  "zh": "王調（樂浪）",
+  "en": "王調（樂浪）",
+  "color": "#8a6d3b",
+  "kind": "warlord"
+ },
+ "geluolu": {
+  "zh": "葛邏祿",
+  "en": "葛邏祿",
+  "color": "#5f8f6f",
+  "kind": "tribal"
+ },
+ "tuqishi": {
+  "zh": "突騎施",
+  "en": "突騎施",
+  "color": "#9a6b3f",
+  "kind": "tribal"
  }
 }
