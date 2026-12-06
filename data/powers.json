@@ -1445,5 +1445,11 @@
   "en": "突騎施",
   "color": "#9a6b3f",
   "kind": "tribal"
+ },
+ "kong-zhou": {
+  "zh": "孔伷",
+  "en": "Kong Zhou",
+  "color": "#4a3fb0",
+  "kind": "local"
  }
 }
