@@ -8,3 +8,5 @@ other periods are an overview — borders at key dates, the main people and
 events — and corrections and additions there are especially welcome.
 
 如發現錯誤或缺漏，歡迎在本倉庫提交 issue，並附出處（書名、卷次與原文）。
+
+[長城與界壕的走向資料（JSON）](data/walls-osm.json) 取自 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。
