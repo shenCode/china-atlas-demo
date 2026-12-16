@@ -1,0 +1,1 @@
+import{a as e,o as t}from"./fanli-C107VRGx.js";import{r as n}from"./react--Gl_WnR8.js";var r=n();function i({to:n,className:i}){let a=n?t(n)?.title:void 0;return(0,r.jsx)(`a`,{className:i?`fanli-link ${i}`:`fanli-link`,href:e(n),lang:`zh-Hant`,"data-key":n,onClick:e=>e.stopPropagation(),children:a?`凡例·${a}`:`凡例`})}export{i as t};

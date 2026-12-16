@@ -579,6 +579,12 @@
   "color": "#ec7d96",
   "kind": "state"
  },
+ "xu-state": {
+  "zh": "許",
+  "en": "Xu",
+  "color": "#2a5fb8",
+  "kind": "state"
+ },
  "yan-state": {
   "zh": "燕",
   "en": "Yan",
