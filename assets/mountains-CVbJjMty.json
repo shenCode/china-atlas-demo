@@ -1,0 +1,1837 @@
+{
+ "_note": "地圖上所標山嶺、峽谷之名的考證頁，並列地圖上各關隘（關隘本有其頁，此處只連結，不重錄）。每頁所引皆逐字錄自維基文庫所存原文，並註明書名、卷次與網址；正文與注文分引，注文標明注家。無出處者不錄，列於未錄之名。此檔由考證工具據考證清單生成，勿手改。",
+ "pages": [
+  {
+   "id": "mount-tai",
+   "zh": "泰山",
+   "kind": "peak",
+   "fids": [
+    "peak-mount-tai"
+   ],
+   "aliases": [
+    "東嶽",
+    "岱宗"
+   ],
+   "ties": [
+    {
+     "alias": "東嶽",
+     "quote": 1,
+     "tie": "泰山爲東嶽"
+    },
+    {
+     "alias": "岱宗",
+     "quote": 2,
+     "tie": "岱宗，泰山也"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "新唐書",
+     "locator": "地理志二·兗州乾封·自注",
+     "text": "有泰山，有東岳祠，",
+     "page": "新唐書/卷038",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷038"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·經",
+     "text": "泰山爲東嶽，在泰山博縣西北，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "史記",
+     "locator": "封禪書",
+     "text": "岱宗，泰山也。",
+     "page": "史記/卷028",
+     "url": "https://zh.wikisource.org/wiki/史記/卷028"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷十·兗州乾封縣",
+     "text": "泰山，一曰岱宗，在縣西北三十里。",
+     "page": "元和郡縣圖志/卷10",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷10"
+    }
+   ],
+   "events": [
+    "huang-chao-end-884"
+   ]
+  },
+  {
+   "id": "mount-hua",
+   "zh": "華山",
+   "kind": "peak",
+   "fids": [
+    "peak-mount-hua"
+   ],
+   "aliases": [
+    "西嶽",
+    "太華"
+   ],
+   "ties": [
+    {
+     "alias": "西嶽",
+     "quote": 2,
+     "tie": "西嶽，華山也"
+    },
+    {
+     "alias": "太華",
+     "quote": 4,
+     "tie": "華山十字分之四隅為四州一名太華"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志上·京兆郡華陰·自注",
+     "text": "有白渠。有華山。",
+     "page": "隋書/卷29",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷29"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·經",
+     "text": "華山爲西嶽，在弘農華陰縣西南，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "史記",
+     "locator": "封禪書",
+     "text": "西嶽，華山也。",
+     "page": "史記/卷028",
+     "url": "https://zh.wikisource.org/wiki/史記/卷028"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二·華州華陰縣",
+     "text": "太華山，在縣南八里。",
+     "page": "元和郡縣圖志/卷02",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷02"
+    },
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "元豐九域志（四庫全書本）",
+     "locator": "卷三·華州·古跡",
+     "text": "華山書疏云華山四州之際東北冀東南豫西南梁西北雍華山十字分之四隅為四州一名太華",
+     "page": "元豐九域志 (四庫全書本)/全覽",
+     "url": "https://zh.wikisource.org/wiki/元豐九域志_(四庫全書本)/全覽"
+    }
+   ]
+  },
+  {
+   "id": "mount-song",
+   "zh": "嵩山",
+   "kind": "peak",
+   "fids": [
+    "peak-mount-song"
+   ],
+   "aliases": [
+    "嵩高"
+   ],
+   "ties": [
+    {
+     "alias": "嵩高",
+     "quote": 3,
+     "tie": "中嶽，嵩高也",
+     "via": {
+      "name": "中嶽",
+      "quote": 2,
+      "tie": "中嶽嵩山"
+     }
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "後漢書",
+     "locator": "郡國志二·潁川郡陽城",
+     "text": "有嵩高山，",
+     "page": "後漢書/卷110",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷110"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志中·河南郡嵩陽·自注",
+     "text": "有嵩高山、少室山、潁水。",
+     "page": "隋書/卷30",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷30"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "唐六典",
+     "locator": "卷三·尚書戶部·自注",
+     "text": "中嶽嵩山在河南告成縣；",
+     "page": "唐六典/卷03",
+     "url": "https://zh.wikisource.org/wiki/唐六典/卷03"
+    },
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "史記",
+     "locator": "封禪書",
+     "text": "中嶽，嵩高也。",
+     "page": "史記/卷028",
+     "url": "https://zh.wikisource.org/wiki/史記/卷028"
+    },
+    {
+     "part": "event",
+     "layer": "note",
+     "book": "新唐書",
+     "locator": "地理志二·河南府陽城·自注",
+     "text": "萬歲登封元年將封嵩山，改陽城曰告成。",
+     "page": "新唐書/卷038",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷038",
+     "event": null
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "新唐書",
+     "locator": "后妃傳上·高宗則天武皇后",
+     "text": "遂封嵩山，禪少室，冊山之神為帝，配為后。",
+     "page": "新唐書/卷076",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷076",
+     "event": null
+    }
+   ]
+  },
+  {
+   "id": "mount-heng",
+   "zh": "衡山",
+   "kind": "peak",
+   "fids": [
+    "peak-mount-heng"
+   ],
+   "aliases": [
+    "南嶽",
+    "岣嶁山"
+   ],
+   "ties": [
+    {
+     "alias": "南嶽",
+     "quote": 3,
+     "tie": "南嶽，衡山也"
+    },
+    {
+     "alias": "岣嶁山",
+     "quote": 2,
+     "tie": "衡山，南嶽也，一名岣嶁山"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志下·衡山郡衡陽·自注",
+     "text": "有衡山、武水、連水。",
+     "page": "隋書/卷31",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷31"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·經",
+     "text": "衡山在長沙湘南縣南，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十九·衡州衡山縣",
+     "text": "衡山，南嶽也，一名岣嶁山，在縣西三十里。",
+     "page": "元和郡縣圖志/卷29",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷29"
+    },
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "史記",
+     "locator": "封禪書",
+     "text": "南嶽，衡山也。",
+     "page": "史記/卷028",
+     "url": "https://zh.wikisource.org/wiki/史記/卷028"
+    },
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "史記",
+     "locator": "封禪書·漢",
+     "text": "登禮灊之天柱山，號曰南岳。",
+     "page": "史記/卷028",
+     "url": "https://zh.wikisource.org/wiki/史記/卷028"
+    }
+   ],
+   "note": "史記封禪書既云「南嶽，衡山也」，又云「登禮灊之天柱山，號曰南岳」；天柱山另有其頁。"
+  },
+  {
+   "id": "mount-lu",
+   "zh": "廬山",
+   "kind": "peak",
+   "fids": [
+    "peak-mount-lu"
+   ],
+   "aliases": [
+    "鄣山"
+   ],
+   "ties": [
+    {
+     "alias": "鄣山",
+     "quote": 1,
+     "tie": "廬山，在縣東三十二里。本名鄣山"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志下·九江郡湓城·自注",
+     "text": "有廬山、望夫山。",
+     "page": "隋書/卷31",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷31"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十八·江州潯陽縣",
+     "text": "廬山，在縣東三十二里。本名鄣山，",
+     "page": "元和郡縣圖志/卷28",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷28"
+    },
+    {
+     "part": "what",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三十九·廬江水·注引王彪之廬山賦叙",
+     "text": "廬山，彭澤之山也，雖非五嶽之數，穹窿嵯峨，寔峻極之名山也。",
+     "page": "水經注/39",
+     "url": "https://zh.wikisource.org/wiki/水經注/39"
+    }
+   ]
+  },
+  {
+   "id": "mount-emei",
+   "zh": "峨眉山",
+   "kind": "peak",
+   "fids": [
+    "peak-mount-emei"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志上·眉山郡峨眉·自注",
+     "text": "有峨眉山、綏山。",
+     "page": "隋書/卷29",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷29"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十一·嘉州峨眉縣",
+     "text": "峨眉大山，在縣西七里。",
+     "page": "元和郡縣圖志/卷31",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷31"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三十三·江水·注（南安縣）",
+     "text": "縣南有峨眉山，",
+     "page": "水經注/33",
+     "url": "https://zh.wikisource.org/wiki/水經注/33"
+    }
+   ]
+  },
+  {
+   "id": "qishan",
+   "zh": "祁山",
+   "kind": "peak",
+   "fids": [
+    "peak-qishan"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷二十·漾水·注",
+     "text": "祁山在嶓冢之西七十許里，山上有城，極爲巖固。昔諸葛亮攻祁山，即斯城也。",
+     "page": "水經注/20",
+     "url": "https://zh.wikisource.org/wiki/水經注/20"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十二·成州長道縣",
+     "text": "祁山，在縣東十里。蜀後主建興六年，諸葛亮率軍攻祁山，即此是也。",
+     "page": "元和郡縣圖志/卷22",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷22"
+    }
+   ],
+   "events": [
+    "northern-expeditions"
+   ]
+  },
+  {
+   "id": "mount-dingjun",
+   "zh": "定軍山",
+   "kind": "peak",
+   "fids": [
+    "peak-mount-dingjun"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志上·漢川郡西縣·自注",
+     "text": "有關官，有定軍山、百牢山、街亭山、嶓塚山。",
+     "page": "隋書/卷29",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷29"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十二·興元府西縣",
+     "text": "定軍山，在縣東六十里。",
+     "page": "元和郡縣圖志/卷22",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷22"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "蜀書·先主傳",
+     "text": "自陽平南渡沔水，緣山稍前，於定軍山勢作營。",
+     "page": "三國志/卷32",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+     "event": "hanzhong-campaign"
+    }
+   ],
+   "events": [
+    "hanzhong-campaign"
+   ]
+  },
+  {
+   "id": "white-wolf-mountain",
+   "zh": "白狼山",
+   "kind": "peak",
+   "fids": [
+    "peak-white-wolf-mountain"
+   ],
+   "aliases": [
+    "白鹿山"
+   ],
+   "ties": [
+    {
+     "alias": "白鹿山",
+     "quote": 1,
+     "tie": "白鹿山西，即白狼山也"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷六十五·漢紀五十七·胡三省注",
+     "text": "《水經註》︰白狼山，在右北平石城縣西。",
+     "page": "資治通鑒 (胡三省音注)/卷065",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷065"
+    },
+    {
+     "part": "name",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷十四·大遼水·注",
+     "text": "北屈逕白鹿山西，即白狼山也。",
+     "page": "水經注/14",
+     "url": "https://zh.wikisource.org/wiki/水經注/14"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "魏書·武帝紀",
+     "text": "八月，登白狼山，卒與虜遇，衆甚盛。",
+     "page": "三國志/卷01",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+     "event": "bailang"
+    }
+   ],
+   "events": [
+    "bailang"
+   ]
+  },
+  {
+   "id": "mount-tianzhu",
+   "zh": "天柱山",
+   "kind": "peak",
+   "fids": [
+    "peak-mount-tianzhu"
+   ],
+   "aliases": [
+    "霍山"
+   ],
+   "ties": [
+    {
+     "alias": "霍山",
+     "quote": 3,
+     "tie": "縣南有天柱山。即霍山也"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "魏書·張遼傳",
+     "text": "灊中有天柱山，高峻二十餘里，道險狹，步徑裁通，",
+     "page": "三國志/卷17",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷17"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·經",
+     "text": "霍山爲南嶽，在廬江灊縣西南，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "name",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·注",
+     "text": "天柱山也。",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "name",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三十五·江水·注",
+     "text": "縣南有天柱山。即霍山也。",
+     "page": "水經注/35",
+     "url": "https://zh.wikisource.org/wiki/水經注/35"
+    },
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "史記",
+     "locator": "封禪書·漢",
+     "text": "登禮灊之天柱山，號曰南岳。",
+     "page": "史記/卷028",
+     "url": "https://zh.wikisource.org/wiki/史記/卷028"
+    }
+   ],
+   "note": "史記封禪書云「登禮灊之天柱山，號曰南岳」；水經云「霍山爲南嶽」，注云「天柱山也」。南嶽之名又見衡山頁。"
+  },
+  {
+   "id": "qinling",
+   "zh": "秦嶺",
+   "kind": "range",
+   "fids": [
+    "range-qinling"
+   ],
+   "aliases": [
+    "秦山"
+   ],
+   "ties": [
+    {
+     "alias": "秦山",
+     "quote": 1,
+     "tie": "秦山，一名秦嶺"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志中·上洛郡上洛·自注",
+     "text": "有秦嶺山、熊耳山、洛水、丹水。",
+     "page": "隋書/卷30",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷30"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷六·虢州閿鄉縣",
+     "text": "秦山，一名秦嶺，在縣南五十里。南入商州，西南入華州。",
+     "page": "元和郡縣圖志/卷06",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷06"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "卷九十五·樊酈滕灌列傳·索隱引三秦記",
+     "text": "長安正南，山名秦嶺，谷名子午",
+     "page": "史記三家註/卷095",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷095"
+    }
+   ]
+  },
+  {
+   "id": "daba-mountains",
+   "zh": "大巴山",
+   "kind": "range",
+   "fids": [
+    "range-daba-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "三省邊防備覽",
+     "locator": "卷之十一策略",
+     "text": "其山之最钜，有名者曰大巴山，大約自秦階折而東為略陽之仇池，經甯羌、南鄭、城固至定遠、巴州。",
+     "page": "三省邊防備覽",
+     "url": "https://zh.wikisource.org/wiki/三省邊防備覽"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "三省邊防備覽",
+     "locator": "卷之七險要下",
+     "text": "考大巴山之腹，在西鄉定遠，山頭則在寧、褒，",
+     "page": "三省邊防備覽",
+     "url": "https://zh.wikisource.org/wiki/三省邊防備覽"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "方輿勝覽（四庫全書本）",
+     "locator": "卷六十六·興元府",
+     "text": "亷水〈出大巴山北宻谷中詳見范栢年註〉",
+     "page": "方輿勝覽 (四庫全書本)/全覽3",
+     "url": "https://zh.wikisource.org/wiki/方輿勝覽_(四庫全書本)/全覽3"
+    }
+   ]
+  },
+  {
+   "id": "wu-mountains",
+   "zh": "巫山",
+   "kind": "range",
+   "fids": [
+    "range-wu-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志上·巴東郡巫山·自注",
+     "text": "舊置建平郡，開皇初郡廢。有巫山。",
+     "page": "隋書/卷29",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷29"
+    },
+    {
+     "part": "what",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三十四·江水·注",
+     "text": "其下十餘里有大巫山，非惟三峽所無，乃當抗峯岷、峨，偕嶺衡、疑。",
+     "page": "水經注/34",
+     "url": "https://zh.wikisource.org/wiki/水經注/34"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三十四·江水·注引郭仲產",
+     "text": "按《地理志》，巫山在縣西南，而今縣東有巫山，將郡、縣居治無恒故也。",
+     "page": "水經注/34",
+     "url": "https://zh.wikisource.org/wiki/水經注/34"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "吳書·吳主傳·孫權",
+     "text": "是歳，劉備師軍來伐，至巫山、秭歸，",
+     "page": "三國志/卷47",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+     "event": "yiling-fawu-221"
+    }
+   ],
+   "events": [
+    "yiling-fawu-221"
+   ]
+  },
+  {
+   "id": "three-gorges",
+   "zh": "三峽",
+   "kind": "gorge",
+   "fids": [
+    "range-three-gorges"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "what",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三十四·江水·注",
+     "text": "自三峽七百里中，兩岸連山，",
+     "page": "水經注/34",
+     "url": "https://zh.wikisource.org/wiki/水經注/34"
+    }
+   ]
+  },
+  {
+   "id": "taihang-mountains",
+   "zh": "太行山",
+   "kind": "range",
+   "fids": [
+    "range-taihang-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "漢書",
+     "locator": "地理志上·序·禹貢",
+     "text": "太行、恆山，至于碣石，入于海。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "後漢書",
+     "locator": "郡國志一·河內郡野王",
+     "text": "有太行山。",
+     "page": "後漢書/卷109",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷109"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·經",
+     "text": "太行山在河內野王縣西北，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷十六·懷州河內縣",
+     "text": "太行山，在縣北二十五里。",
+     "page": "元和郡縣圖志/卷16",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷16"
+    }
+   ]
+  },
+  {
+   "id": "luliang-mountains",
+   "zh": "呂梁山",
+   "kind": "range",
+   "fids": [
+    "range-luliang-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三·河水·注引司馬彪",
+     "text": "呂梁在離石縣西。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "今于縣西歷山尋河，竝無過峘，至是乃爲河之巨險，即呂梁矣，在離石北以東，可二百有餘里也。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    },
+    {
+     "part": "what",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "其水西流，歷于呂梁之山，而爲呂梁洪。其山巖層岫衍，澗曲崖深，巨石崇竦，璧立千仞，",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    }
+   ],
+   "differ": [
+    {
+     "note": "呂梁所在：注引司馬彪云「呂梁在離石縣西」，此從之，圖上山脈即此；酈道元以爲「今于縣西歷山尋河，竝無過峘」，謂呂梁「在離石北以東，可二百有餘里也」，附記於此。",
+     "lead": 0,
+     "others": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yin-mountains",
+   "zh": "陰山",
+   "kind": "range",
+   "fids": [
+    "range-yin-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "漢書",
+     "locator": "匈奴傳下·元帝初即位·侯應議",
+     "text": "臣聞北邊塞至遼東，外有陰山，東西千餘里，草木茂盛，多禽獸，本冒頓單于依阻其中，治作弓矢，來出為寇，是其苑囿也。",
+     "page": "漢書/卷094下",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷094下"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志中·定襄郡大利·自注",
+     "text": "有長城。有陰山。有紫河。",
+     "page": "隋書/卷30",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷30"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "陰山在五原北。即此山也。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "史記",
+     "locator": "匈奴列傳",
+     "text": "築長城，自代并陰山下，至高闕爲塞。",
+     "page": "史記/卷110",
+     "url": "https://zh.wikisource.org/wiki/史記/卷110",
+     "event": "zhao-wall"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "新唐書",
+     "locator": "太宗紀",
+     "text": "甲辰，李靖及突厥戰于陰山，敗之。",
+     "page": "新唐書/卷002",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷002",
+     "event": "yinshan-630"
+    }
+   ],
+   "events": [
+    "zhao-wall",
+    "yinshan-630"
+   ],
+   "passes": [
+    "pass-gaoque"
+   ]
+  },
+  {
+   "id": "yan-mountains",
+   "zh": "燕山",
+   "kind": "range",
+   "fids": [
+    "range-yan-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志中·漁陽郡無終·自注",
+     "text": "有長城。有燕山、無終山。",
+     "page": "隋書/卷30",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷30"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "卷四·周本紀第四·正義引括地志",
+     "text": "燕山在幽州漁陽縣東南六十里。",
+     "page": "史記三家註/卷004",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷004"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "資治通鑑",
+     "locator": "卷九十六·晉紀十八·顯宗成皇帝咸康四年",
+     "text": "北平相陽裕帥其民數千家登燕山以自固，",
+     "page": "資治通鑑/卷096",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷096",
+     "event": null
+    }
+   ],
+   "note": "括地志、隋書地理志記燕山在漁陽、無終：括地志云「燕山在幽州漁陽縣東南六十里」，隋書地理志漁陽郡無終縣「有燕山、無終山」。"
+  },
+  {
+   "id": "qilian-mountains",
+   "zh": "祁連山",
+   "kind": "range",
+   "fids": [
+    "range-qilian-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "新唐書",
+     "locator": "地理志四·甘州張掖·自注",
+     "text": "有祁連山、合黎山。",
+     "page": "新唐書/卷040",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷040"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷四十·甘州張掖縣",
+     "text": "祁連山，在縣西南二百里。張掖、酒泉二界上，美水茂草，山中冬溫夏涼，宜放牧，",
+     "page": "元和郡縣圖志/卷40",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷40"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "史記",
+     "locator": "衛將軍驃騎列傳·霍去病",
+     "text": "驃騎將軍踰居延至祁連山，捕首虜甚多。",
+     "page": "史記/卷111",
+     "url": "https://zh.wikisource.org/wiki/史記/卷111",
+     "event": "hexi-121"
+    }
+   ],
+   "events": [
+    "hexi-121"
+   ]
+  },
+  {
+   "id": "long-mountains",
+   "zh": "隴山",
+   "kind": "range",
+   "fids": [
+    "range-long-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志上·扶風郡汧源·自注",
+     "text": "有隴山、汧山、汧水。",
+     "page": "隋書/卷29",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷29"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二·隴州汧源縣",
+     "text": "隴山，在縣西六十二里。",
+     "page": "元和郡縣圖志/卷02",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷02"
+    }
+   ]
+  },
+  {
+   "id": "min-mountains",
+   "zh": "岷山",
+   "kind": "range",
+   "fids": [
+    "range-min-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷三十三·江水·經",
+     "text": "岷山在蜀郡氐道縣，大江所出，東南過其縣北。",
+     "page": "水經注/33",
+     "url": "https://zh.wikisource.org/wiki/水經注/33"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志上·臨洮郡臨洮·自注",
+     "text": "有岷山、崆峒山。",
+     "page": "隋書/卷29",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷29"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·經",
+     "text": "岷山在蜀郡湔氐道西，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十九·岷州溢樂縣",
+     "text": "岷山，在縣南一里。",
+     "page": "元和郡縣圖志/卷39",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷39"
+    }
+   ]
+  },
+  {
+   "id": "dabie-mountains",
+   "zh": "大別山",
+   "kind": "range",
+   "fids": [
+    "range-dabie-mountains"
+   ],
+   "aliases": [
+    "檀公峴"
+   ],
+   "ties": [
+    {
+     "alias": "檀公峴",
+     "quote": 4,
+     "tie": "檀公峴，蓋大別之異名也"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "後漢書",
+     "locator": "郡國志四·廬江郡安豐",
+     "text": "安豐，有大別山。",
+     "page": "後漢書/卷112",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷112"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "隋書",
+     "locator": "地理志下·弋陽郡期思·自注",
+     "text": "有後齊光化郡，亦廢入焉。有大別山。",
+     "page": "隋書/卷31",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷31"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·經",
+     "text": "大別山在廬江安豐縣西南，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷三十二·決水·經",
+     "text": "出廬江雩婁縣南大別山，",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    },
+    {
+     "part": "name",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷三十二·決水·注",
+     "text": "俗名之爲檀公峴，蓋大別之異名也。",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "水經注",
+     "locator": "卷二十八·沔水·注引京相璠、杜預",
+     "text": "京相璠《春秋土地名》曰：大別，漢東山名也。在安豐縣南。杜預《釋地》曰：二別近漢之名，無緣乃在安豐也。",
+     "page": "水經注/28",
+     "url": "https://zh.wikisource.org/wiki/水經注/28"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "漢書",
+     "locator": "地理志上·序·禹貢",
+     "text": "嶓冢道漾，東流為漢，又東為滄浪之水，過三澨，至于大別，南入于江，",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "春秋左氏傳",
+     "locator": "定公四年·傳",
+     "text": "乃濟漢而陳．自小別至于大別．",
+     "page": "春秋左氏傳/定公",
+     "url": "https://zh.wikisource.org/wiki/春秋左氏傳/定公",
+     "event": null
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十七·沔州漢陽縣",
+     "text": "魯山，一名大別山，在縣東北一百步。",
+     "page": "元和郡縣圖志/卷27",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷27"
+    }
+   ],
+   "differ": [
+    {
+     "note": "大別山所在：後漢書郡國志云「安豐，有大別山」，水經云「大別山在廬江安豐縣西南」，京相璠亦云「在安豐縣南」，今從後漢書郡國志、水經，圖上山脈即此。禹貢云「至于大別，南入于江」，左傳云「自小別至于大別」，杜預以爲「二別近漢之名，無緣乃在安豐也」，元和郡縣圖志遂云「魯山，一名大別山」，在沔州漢陽縣，附記於此。",
+     "lead": 0,
+     "others": [
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xiao-mountains",
+   "zh": "崤山",
+   "kind": "range",
+   "fids": [
+    "range-xiao-mountains"
+   ],
+   "aliases": [
+    "嶔山",
+    "殽",
+    "嶔岑山"
+   ],
+   "ties": [
+    {
+     "alias": "嶔山",
+     "quote": 1,
+     "tie": "二崤山，又名嶔山"
+    },
+    {
+     "alias": "殽",
+     "quote": 3,
+     "tie": "殽，二殽山也"
+    },
+    {
+     "alias": "嶔岑山",
+     "quote": 5,
+     "tie": "崤，山名；底，阪也。一名嶔岑山"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "後漢書",
+     "locator": "郡國志一·弘農郡黽池",
+     "text": "有二崤。",
+     "page": "後漢書/卷109",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷109"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷五·河南府永寧縣",
+     "text": "二崤山，又名嶔山，在縣北二十八里。春秋時秦將襲鄭，蹇叔哭送其子曰：「晉人禦師必於崤。崤有二陵，其南陵夏後皋之墓，北陵文王之所避風雨。必死是閒。」",
+     "page": "元和郡縣圖志/卷05",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷05"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "春秋左氏傳",
+     "locator": "僖公三十二年·傳",
+     "text": "晉人禦師必於殽，殽有二陵焉。",
+     "page": "春秋左氏傳/僖公",
+     "url": "https://zh.wikisource.org/wiki/春秋左氏傳/僖公"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "卷五十五·留侯世家·正義",
+     "text": "殽，二殽山也，在洛州永寧縣西北二十八里。",
+     "page": "史記三家註/卷055",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷055"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "後漢書",
+     "locator": "光武帝紀上",
+     "text": "馮異與赤眉戰於崤底，大破之，",
+     "page": "後漢書/卷1",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷1",
+     "event": "xiaodi-yiyang-27"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "後漢書",
+     "locator": "光武帝紀上·李賢注",
+     "text": "崤，山名；底，阪也。一名嶔岑山，在今洛州永寧縣西北。",
+     "page": "後漢書/卷1",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷1"
+    }
+   ],
+   "events": [
+    "xiao-627",
+    "xiaodi-yiyang-27"
+   ]
+  },
+  {
+   "id": "funiu-mountains",
+   "zh": "伏牛山",
+   "kind": "range",
+   "fids": [
+    "range-funiu-mountains"
+   ],
+   "aliases": [
+    "天息山"
+   ],
+   "ties": [
+    {
+     "alias": "天息山",
+     "quote": 0,
+     "tie": "天息山，一名伏牛山"
+    }
+   ],
+   "quotes": [
+    {
+     "part": "name",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷六·汝州魯山縣",
+     "text": "天息山，一名伏牛山。",
+     "page": "元和郡縣圖志/卷06",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷06"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "水經注",
+     "locator": "卷二十一·汝水·經",
+     "text": "汝水出河南梁縣勉鄉西天息山，",
+     "page": "水經注/21",
+     "url": "https://zh.wikisource.org/wiki/水經注/21"
+    }
+   ]
+  },
+  {
+   "id": "nanling-five-ranges",
+   "zh": "南嶺（五嶺）",
+   "kind": "range",
+   "fids": [
+    "range-nanling-five-ranges"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "晉書",
+     "locator": "地理志下·交州",
+     "text": "自北徂南，入越之道，必由嶺嶠，時有五處，故曰五嶺。",
+     "page": "晉書/卷015",
+     "url": "https://zh.wikisource.org/wiki/晉書/卷015"
+    },
+    {
+     "part": "what",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "卷六·秦始皇本紀·始皇三十三年·正義引廣州記",
+     "text": "廣州記云：「五嶺者，大庾、始安、臨賀、揭楊、桂陽。」",
+     "page": "史記三家註/卷006",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷006"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十四·韶州始興縣",
+     "text": "秦南有五嶺之戍，謂大庾、始安、臨賀、桂陽、揭陽縣也。",
+     "page": "元和郡縣圖志/卷34",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷34"
+    },
+    {
+     "part": "name",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "卷六·秦始皇本紀·始皇三十三年·正義引輿地志",
+     "text": "《輿地志》云：「一曰臺嶺，亦名塞上，今名大庾；二曰騎田；三曰都龐；四曰萌諸；五曰越嶺。」",
+     "page": "史記三家註/卷006",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷006"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十七·桂州全義縣",
+     "text": "越城嶠，在縣北三里。即五嶺之最西嶺也。",
+     "page": "元和郡縣圖志/卷37",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷37"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "史記",
+     "locator": "張耳陳餘列傳",
+     "text": "北有長城之役，南有五嶺之戍，",
+     "page": "史記/卷089",
+     "url": "https://zh.wikisource.org/wiki/史記/卷089",
+     "event": "mig-wuling-214bce"
+    }
+   ],
+   "events": [
+    "mig-wuling-214bce"
+   ],
+   "differ": [
+    {
+     "note": "五嶺之名，正義引廣州記云「五嶺者，大庾、始安、臨賀、揭楊、桂陽」，元和郡縣圖志亦云「謂大庾、始安、臨賀、桂陽、揭陽縣也」，此從之；正義又引輿地志云「一曰臺嶺，亦名塞上，今名大庾；二曰騎田；三曰都龐；四曰萌諸；五曰越嶺」，附記於此。",
+     "lead": 1,
+     "others": [
+      3
+     ]
+    }
+   ],
+   "note": "南嶺，今名；此頁所引之書皆稱五嶺，晉書地理志云「自北徂南，入越之道，必由嶺嶠，時有五處，故曰五嶺」。"
+  },
+  {
+   "id": "wuyi-mountains",
+   "zh": "武夷山",
+   "kind": "range",
+   "fids": [
+    "range-wuyi-mountains"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "新唐書",
+     "locator": "地理志五·建州建陽·自注",
+     "text": "有武夷山。",
+     "page": "新唐書/卷041",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷041"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百一·建州建陽縣",
+     "text": "武夷山在縣北一百二十八里蕭子開建安記云武夷山髙五百仞崖石悉紅紫二色望之若朝霞",
+     "page": "太平寰宇記 (四庫全書本)/全覽4",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽4"
+    }
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "zh": "函谷關",
+   "ids": [
+    "pass-hangu-qin",
+    "pass-hangu-han"
+   ]
+  },
+  {
+   "zh": "潼關",
+   "ids": [
+    "pass-tongguan"
+   ]
+  },
+  {
+   "zh": "武關",
+   "ids": [
+    "pass-wuguan"
+   ]
+  },
+  {
+   "zh": "散關",
+   "ids": [
+    "pass-sanguan"
+   ]
+  },
+  {
+   "zh": "大震關",
+   "ids": [
+    "pass-dazhen"
+   ]
+  },
+  {
+   "zh": "蕭關",
+   "ids": [
+    "pass-xiaoguan"
+   ]
+  },
+  {
+   "zh": "蒲津關",
+   "ids": [
+    "pass-pujin"
+   ]
+  },
+  {
+   "zh": "虎牢",
+   "ids": [
+    "pass-hulao"
+   ]
+  },
+  {
+   "zh": "轘轅關",
+   "ids": [
+    "pass-huanyuan"
+   ]
+  },
+  {
+   "zh": "伊闕",
+   "ids": [
+    "pass-yique"
+   ]
+  },
+  {
+   "zh": "井陘",
+   "ids": [
+    "pass-jingxing"
+   ]
+  },
+  {
+   "zh": "軹關陘",
+   "ids": [
+    "pass-zhiguan"
+   ]
+  },
+  {
+   "zh": "太行陘",
+   "ids": [
+    "pass-taihangxing"
+   ]
+  },
+  {
+   "zh": "白陘",
+   "ids": [
+    "pass-baixing"
+   ]
+  },
+  {
+   "zh": "滏口陘",
+   "ids": [
+    "pass-fukou"
+   ]
+  },
+  {
+   "zh": "飛狐陘",
+   "ids": [
+    "pass-feihu"
+   ]
+  },
+  {
+   "zh": "蒲陰陘",
+   "ids": [
+    "pass-puyin"
+   ]
+  },
+  {
+   "zh": "居庸",
+   "ids": [
+    "pass-juyong"
+   ]
+  },
+  {
+   "zh": "句注",
+   "ids": [
+    "pass-gouzhu"
+   ]
+  },
+  {
+   "zh": "盧龍塞",
+   "ids": [
+    "pass-lulong"
+   ]
+  },
+  {
+   "zh": "臨渝關",
+   "ids": [
+    "pass-linyu"
+   ]
+  },
+  {
+   "zh": "陽平關",
+   "ids": [
+    "pass-yangping"
+   ]
+  },
+  {
+   "zh": "劍閣",
+   "ids": [
+    "pass-jiange"
+   ]
+  },
+  {
+   "zh": "玉門關",
+   "ids": [
+    "pass-yumen-han",
+    "pass-yumen-tang"
+   ]
+  },
+  {
+   "zh": "陽關",
+   "ids": [
+    "pass-yangguan"
+   ]
+  },
+  {
+   "zh": "雞鹿塞",
+   "ids": [
+    "pass-jilu"
+   ]
+  },
+  {
+   "zh": "高闕",
+   "ids": [
+    "pass-gaoque"
+   ]
+  },
+  {
+   "zh": "橫浦關",
+   "ids": [
+    "pass-hengpu"
+   ]
+  },
+  {
+   "zh": "陽山關",
+   "ids": [
+    "pass-yangshan"
+   ]
+  },
+  {
+   "zh": "湟谿關",
+   "ids": [
+    "pass-huangxi"
+   ]
+  },
+  {
+   "zh": "江關",
+   "ids": [
+    "pass-jiangguan"
+   ]
+  },
+  {
+   "zh": "昭關",
+   "ids": [
+    "pass-zhaoguan"
+   ]
+  },
+  {
+   "zh": "冥阨",
+   "ids": [
+    "pass-minge"
+   ]
+  }
+ ],
+ "left": [
+  {
+   "zh": "武陵山",
+   "fids": [
+    "range-wuling-mountains"
+   ],
+   "why": "遍檢快取全部書頁（正史、資治通鑑及胡注、水經注、元和郡縣圖志、太平寰宇記、方輿勝覽等）：僅隋書地理志、輿地廣記各記一縣之武陵山，北夢瑣言一語及之，皆不能證圖上橫亙湘、黔之間之武陵山脈，故不立頁。"
+  }
+ ],
+ "must": {
+  "chunqiu": [
+   "泰山",
+   "華山",
+   "衡山",
+   "崤山",
+   "大別山",
+   "巫山",
+   "武關",
+   "虎牢",
+   "伊闕",
+   "昭關",
+   "冥阨",
+   "轘轅關"
+  ],
+  "zhanguo": [
+   "崤山",
+   "太行山",
+   "陰山",
+   "華山",
+   "泰山",
+   "岷山",
+   "巫山",
+   "呂梁山",
+   "函谷關",
+   "武關",
+   "井陘",
+   "句注",
+   "江關"
+  ],
+  "qin": [
+   "陰山",
+   "南嶺（五嶺）",
+   "泰山",
+   "秦嶺",
+   "太行山",
+   "崤山",
+   "函谷關",
+   "武關",
+   "高闕",
+   "橫浦關",
+   "陽山關",
+   "湟谿關"
+  ],
+  "xihan": [
+   "祁連山",
+   "陰山",
+   "泰山",
+   "華山",
+   "嵩山",
+   "天柱山",
+   "南嶺（五嶺）",
+   "隴山",
+   "函谷關",
+   "玉門關",
+   "陽關",
+   "蕭關",
+   "雞鹿塞"
+  ],
+  "xin": [
+   "泰山",
+   "陰山",
+   "祁連山",
+   "崤山",
+   "華山",
+   "函谷關",
+   "玉門關",
+   "陽關",
+   "武關",
+   "蕭關"
+  ],
+  "donghan": [
+   "泰山",
+   "祁連山",
+   "陰山",
+   "崤山",
+   "隴山",
+   "嵩山",
+   "函谷關",
+   "散關",
+   "玉門關",
+   "居庸",
+   "虎牢"
+  ],
+  "tk": [
+   "祁山",
+   "定軍山",
+   "白狼山",
+   "秦嶺",
+   "巫山",
+   "三峽",
+   "天柱山",
+   "隴山",
+   "陽平關",
+   "劍閣",
+   "潼關",
+   "散關",
+   "盧龍塞"
+  ],
+  "wj": [
+   "泰山",
+   "陰山",
+   "秦嶺",
+   "隴山",
+   "太行山",
+   "廬山",
+   "潼關",
+   "劍閣",
+   "居庸",
+   "井陘",
+   "散關"
+  ],
+  "ej": [
+   "廬山",
+   "陰山",
+   "太行山",
+   "秦嶺",
+   "泰山",
+   "峨眉山",
+   "潼關",
+   "劍閣",
+   "散關",
+   "井陘",
+   "滏口陘"
+  ],
+  "nb": [
+   "陰山",
+   "呂梁山",
+   "太行山",
+   "嵩山",
+   "廬山",
+   "華山",
+   "潼關",
+   "大震關",
+   "虎牢",
+   "伊闕",
+   "劍閣",
+   "井陘",
+   "滏口陘",
+   "散關"
+  ],
+  "sui": [
+   "泰山",
+   "華山",
+   "陰山",
+   "太行山",
+   "嵩山",
+   "潼關",
+   "臨渝關",
+   "大震關",
+   "散關",
+   "劍閣",
+   "句注"
+  ],
+  "tang": [
+   "陰山",
+   "泰山",
+   "華山",
+   "嵩山",
+   "太行山",
+   "秦嶺",
+   "峨眉山",
+   "廬山",
+   "潼關",
+   "玉門關",
+   "陽關",
+   "大震關",
+   "劍閣",
+   "散關",
+   "蕭關",
+   "井陘",
+   "伊闕"
+  ],
+  "wudai": [
+   "太行山",
+   "燕山",
+   "陰山",
+   "泰山",
+   "華山",
+   "嵩山",
+   "潼關",
+   "居庸",
+   "句注",
+   "散關",
+   "劍閣",
+   "臨渝關",
+   "井陘"
+  ],
+  "beisong": [
+   "泰山",
+   "燕山",
+   "太行山",
+   "陰山",
+   "峨眉山",
+   "句注",
+   "居庸",
+   "潼關",
+   "劍閣",
+   "散關",
+   "井陘"
+  ],
+  "nansong": [
+   "秦嶺",
+   "大巴山",
+   "大別山",
+   "武夷山",
+   "廬山",
+   "衡山",
+   "南嶺（五嶺）",
+   "燕山",
+   "太行山",
+   "散關",
+   "劍閣",
+   "潼關"
+  ]
+ }
+}

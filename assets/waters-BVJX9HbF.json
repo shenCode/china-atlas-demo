@@ -1,0 +1,3897 @@
+{
+ "_note": "地圖上各期河湖與運河之名的考證頁。每頁所引皆逐字錄自維基文庫所存原文，並註明書名、卷次與網址；無出處者不錄，列於未錄之名。此檔由考證工具據考證清單生成，勿手改。",
+ "pages": [
+  {
+   "id": "he",
+   "zh": "河水（黃河）",
+   "kind": "river",
+   "fids": [
+    "river-he",
+    "river-he-2",
+    "river-he-3",
+    "river-he-4",
+    "river-he-5",
+    "river-he-6"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "道河積石，至于龍門，南至于華陰，東至于厎柱，又東至于盟津，東過洛汭，至于大伾，北過降水，至于大陸，又北播為九河，同為逆河，入于海。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷一·河水·經",
+     "text": "崑崙墟在西北，",
+     "page": "水經注/01",
+     "url": "https://zh.wikisource.org/wiki/水經注/01"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷一·河水·經",
+     "text": "出其東北陬，",
+     "page": "水經注/01",
+     "url": "https://zh.wikisource.org/wiki/水經注/01"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷一·河水·注引山海經",
+     "text": "《山海經》曰：崑崙墟在西北，河水出其東北隅。",
+     "page": "水經注/01",
+     "url": "https://zh.wikisource.org/wiki/水經注/01"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷一·河水·注引爾雅",
+     "text": "《爾雅》曰：河出崑崙虛，色白，所渠并千七百一川，色黃。",
+     "page": "水經注/01",
+     "url": "https://zh.wikisource.org/wiki/水經注/01"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷五·河水·經",
+     "text": "又東北過利縣北，又東北過甲下邑，濟水從西來注之，又東北入于海。",
+     "page": "水經注/05",
+     "url": "https://zh.wikisource.org/wiki/水經注/05"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷二·河水·注引秦州記",
+     "text": "《秦州記》曰：枹䍐原北有鳳林川，川中則黃河東流也。",
+     "page": "水經注/02",
+     "url": "https://zh.wikisource.org/wiki/水經注/02"
+    }
+   ],
+   "events": [
+    "dis-flood-jiyuan-699"
+   ],
+   "differ": [
+    {
+     "note": "河源：此從禹貢，導河自積石。水經言河水出崑崙墟東北陬；注引山海經、爾雅，亦言河出崑崙。",
+     "lead": 0,
+     "others": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yellow-river-yu-course",
+   "zh": "河水（禹河故道）",
+   "kind": "river",
+   "fids": [
+    "river-yellow-river-yu-course"
+   ],
+   "to": -602,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "道河積石，至于龍門，南至于華陰，東至于厎柱，又東至于盟津，東過洛汭，至于大伾，北過降水，至于大陸，又北播為九河，同為逆河，入于海。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "漢書",
+     "locator": "溝洫志·王橫語",
+     "text": "禹之行河水，本隨西山下東北去。周譜云定王五年河徙，則今所行非禹之所穿也。",
+     "page": "漢書/卷029",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷029"
+    }
+   ]
+  },
+  {
+   "id": "yellow-river-pre-han-course",
+   "zh": "河水（西漢故道）",
+   "kind": "river",
+   "fids": [
+    "river-yellow-river-pre-han-course"
+   ],
+   "from": -601,
+   "to": 10,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "漢書",
+     "locator": "溝洫志·王橫語",
+     "text": "禹之行河水，本隨西山下東北去。周譜云定王五年河徙，則今所行非禹之所穿也。",
+     "page": "漢書/卷029",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷029"
+    },
+    {
+     "part": "event",
+     "book": "漢書",
+     "locator": "王莽傳中·始建國三年",
+     "text": "河決魏郡，泛清河以東數郡。",
+     "page": "漢書/卷099中",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷099中"
+    }
+   ],
+   "events": [
+    "dis-flood-suanzao-168bce",
+    "dis-flood-dunqiu-132bce",
+    "dis-flood-huzi-109bce",
+    "dis-flood-lingmingdu-39bce",
+    "dis-flood-jindi-29bce",
+    "dis-flood-weijun-11"
+   ]
+  },
+  {
+   "id": "yellow-river-eastern-han-course",
+   "zh": "河水（東漢故道）",
+   "kind": "river",
+   "fids": [
+    "river-yellow-river-eastern-han-course"
+   ],
+   "from": 11,
+   "to": 1047,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "後漢書",
+     "locator": "顯宗孝明帝紀·永平十三年詔",
+     "text": "今旣築隄理渠，絕水立門，河、汴分流，復其舊迹",
+     "page": "後漢書/卷2",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷2"
+    },
+    {
+     "part": "event",
+     "book": "漢書",
+     "locator": "王莽傳中·始建國三年",
+     "text": "河決魏郡，泛清河以東數郡。",
+     "page": "漢書/卷099中",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷099中"
+    },
+    {
+     "part": "event",
+     "book": "後漢書",
+     "locator": "顯宗孝明帝紀·永平十二年",
+     "text": "夏四月，遣將作謁者王吳修汴渠，自滎陽至于千乘海口。",
+     "page": "後漢書/卷2",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷2"
+    },
+    {
+     "part": "event",
+     "book": "後漢書",
+     "locator": "顯宗孝明帝紀·永平十三年",
+     "text": "夏四月，汴渠成。",
+     "page": "後漢書/卷2",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷2"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "仁宗紀三·慶曆八年",
+     "text": "丙子，河決澶州商胡埽。",
+     "page": "宋史/卷011",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷011"
+    }
+   ],
+   "events": [
+    "dis-flood-weijun-11",
+    "dis-flood-dizhou-693",
+    "dis-flood-bozhou-722",
+    "dis-flood-weizhou-726",
+    "dis-flood-yunzhou-938",
+    "dis-flood-huazhou-941",
+    "dis-flood-huazhou-944",
+    "dis-flood-yangliu-946",
+    "dis-flood-yuchi-948",
+    "dis-flood-zhengzhou-950",
+    "dis-flood-zhenghua-952",
+    "dis-flood-eight-954",
+    "dis-flood-yuanwu-959",
+    "dis-flood-huazhou-1019",
+    "dis-flood-henglong-1034",
+    "dis-flood-shanghu-1048"
+   ]
+  },
+  {
+   "id": "yellow-river-northern-course",
+   "zh": "河水（北流）",
+   "kind": "river",
+   "fids": [
+    "river-yellow-river-northern-course",
+    "river-yellow-river-northern-course-2",
+    "river-yellow-river-northern-course-3"
+   ],
+   "from": 1048,
+   "to": 1127,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "宋史",
+     "locator": "仁宗紀三·慶曆八年",
+     "text": "丙子，河決澶州商胡埽。",
+     "page": "宋史/卷011",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷011"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志一·熙寧二年",
+     "text": "丙午，大河東徙，北流淺小。戊申，北流閉。",
+     "page": "宋史/卷091",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷091"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志二·元豐四年",
+     "text": "四年四月，小吳埽復大決，自澶注入御河，恩州危甚。",
+     "page": "宋史/卷092",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷092"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志三·紹聖元年",
+     "text": "盡閉北流，全河之水，東還故道。",
+     "page": "宋史/卷093",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷093"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志三·元符二年",
+     "text": "六月末，河決內黃口，東流遂斷絕。",
+     "page": "宋史/卷093",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷093"
+    }
+   ],
+   "events": [
+    "dis-flood-shanghu-1048",
+    "dis-flood-yingcang-1117"
+   ]
+  },
+  {
+   "id": "yellow-river-eastern-course",
+   "zh": "河水（東流·二股河）",
+   "kind": "river",
+   "fids": [
+    "river-yellow-river-eastern-course"
+   ],
+   "from": 1060,
+   "to": 1080,
+   "aliases": [
+    "二股河"
+   ],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "宋史",
+     "locator": "河渠志一·嘉祐五年",
+     "text": "五年，河流派別于魏之第六埽，曰二股河，其廣二百尺。",
+     "page": "宋史/卷091",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷091"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志一·熙寧二年",
+     "text": "丙午，大河東徙，北流淺小。戊申，北流閉。",
+     "page": "宋史/卷091",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷091"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志二·元豐四年",
+     "text": "六月戊午，詔：「東流已填淤不可復，將來更不修閉小吳決口",
+     "page": "宋史/卷092",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷092"
+    }
+   ]
+  },
+  {
+   "id": "yellow-river-eastern-course-2",
+   "zh": "河水（東流）",
+   "kind": "river",
+   "fids": [
+    "river-yellow-river-eastern-course-2"
+   ],
+   "from": 1094,
+   "to": 1098,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "宋史",
+     "locator": "河渠志三·紹聖元年",
+     "text": "盡閉北流，全河之水，東還故道。",
+     "page": "宋史/卷093",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷093"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志三·元符二年",
+     "text": "六月末，河決內黃口，東流遂斷絕。",
+     "page": "宋史/卷093",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷093"
+    }
+   ]
+  },
+  {
+   "id": "yellow-river-southern-course",
+   "zh": "河水（南流奪淮）",
+   "kind": "river",
+   "fids": [
+    "river-yellow-river-southern-course"
+   ],
+   "from": 1128,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "宋史",
+     "locator": "高宗紀二·建炎二年",
+     "text": "是冬，杜充決黃河，自泗入淮，以阻金兵。",
+     "page": "宋史/卷025",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷025"
+    }
+   ],
+   "events": [
+    "dis-flood-ducheng-1128"
+   ]
+  },
+  {
+   "id": "huzi-breach",
+   "zh": "瓠子決河",
+   "kind": "river",
+   "fids": [
+    "river-huzi-breach"
+   ],
+   "from": -131,
+   "to": -108,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "史記",
+     "locator": "河渠書",
+     "text": "今天子元光之中，而河決於瓠子，東南注鉅野，通於淮、泗。",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    },
+    {
+     "part": "event",
+     "book": "史記",
+     "locator": "河渠書",
+     "text": "自河決瓠子後二十餘歲，歲因以數不登，而梁楚之地尤甚。",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    },
+    {
+     "part": "event",
+     "book": "史記",
+     "locator": "河渠書",
+     "text": "天子乃使汲仁、郭昌發卒數萬人塞瓠子決。",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    }
+   ],
+   "events": [
+    "dis-flood-huzi-109bce"
+   ]
+  },
+  {
+   "id": "liangshan-marsh",
+   "zh": "梁山泊",
+   "kind": "lake",
+   "fids": [
+    "lake-liangshan-marsh"
+   ],
+   "from": 944,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "舊五代史",
+     "locator": "少帝紀二·開運元年",
+     "text": "丙辰，滑州河決，漂註曹、單、濮、鄆等州之境，環梁山合於汶、濟。",
+     "page": "舊五代史/卷82",
+     "url": "https://zh.wikisource.org/wiki/舊五代史/卷82"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志一·天禧三年",
+     "text": "天禧三年六月乙未夜，滑州河溢城西北天臺山旁，俄復潰於城西南，岸摧七百步，漫溢州城，曆澶、濮、曹、鄆，注梁山泊",
+     "page": "宋史/卷091",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷091"
+    }
+   ],
+   "events": [
+    "dis-flood-huazhou-944",
+    "dis-flood-huazhou-1019"
+   ]
+  },
+  {
+   "id": "dizhu-sanmen",
+   "zh": "砥柱·三門",
+   "kind": "gorge",
+   "fids": [
+    "water-dizhu-sanmen"
+   ],
+   "aliases": [
+    "厎柱"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "水經注",
+     "locator": "卷四·河水·注",
+     "text": "河水分流，包山而過，山見水中若柱然，故曰砥柱也。",
+     "page": "水經注/04",
+     "url": "https://zh.wikisource.org/wiki/水經注/04"
+    },
+    {
+     "part": "course",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "道河積石，至于龍門，南至于華陰，東至于厎柱，又東至于盟津，東過洛汭，至于大伾，北過降水，至于大陸，又北播為九河，同為逆河，入于海。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷四·河水·注",
+     "text": "故曰砥柱也。三穿既決，水流疎分，指狀表目，亦謂之三門矣。",
+     "page": "水經注/04",
+     "url": "https://zh.wikisource.org/wiki/水經注/04"
+    }
+   ],
+   "events": [
+    "dizhu-638",
+    "sanmen-734",
+    "sanmen-742",
+    "sanmen-786",
+    "sanmen-963",
+    "cy-zhongliudizhu"
+   ]
+  },
+  {
+   "id": "wujia",
+   "zh": "北河",
+   "kind": "river",
+   "fids": [
+    "river-wujia",
+    "river-wujia-10",
+    "river-wujia-11",
+    "river-wujia-12",
+    "river-wujia-13",
+    "river-wujia-14",
+    "river-wujia-15",
+    "river-wujia-16",
+    "river-wujia-17",
+    "river-wujia-18",
+    "river-wujia-2",
+    "river-wujia-3",
+    "river-wujia-4",
+    "river-wujia-5",
+    "river-wujia-6",
+    "river-wujia-7",
+    "river-wujia-8",
+    "river-wujia-9"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "河水又屈而東流，爲北河。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "北河又南合南河。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    },
+    {
+     "part": "event",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "漢武帝元朔二年，大將軍衛青，絶梓嶺，梁北河是也。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    }
+   ]
+  },
+  {
+   "id": "huang-river-xining",
+   "zh": "湟水",
+   "kind": "river",
+   "fids": [
+    "river-huang-river-xining"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二·河水·注",
+     "text": "南有湟水出塞外，東逕西王母石室、石釜、西海鹽池北",
+     "page": "水經注/02",
+     "url": "https://zh.wikisource.org/wiki/水經注/02"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二·河水·注",
+     "text": "湟水又東南流逕龍夷城，故西零之地也。",
+     "page": "水經注/02",
+     "url": "https://zh.wikisource.org/wiki/水經注/02"
+    }
+   ]
+  },
+  {
+   "id": "tao-river",
+   "zh": "洮水",
+   "kind": "river",
+   "fids": [
+    "river-tao-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二·河水·經",
+     "text": "又東過隴西河關縣北，洮水從東南來流注之。",
+     "page": "水經注/02",
+     "url": "https://zh.wikisource.org/wiki/水經注/02"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二·河水·注引沙州記",
+     "text": "《沙州記》曰：洮水與墊江水俱出臺山，山南即墊江源，山東則洮水源。",
+     "page": "水經注/02",
+     "url": "https://zh.wikisource.org/wiki/水經注/02"
+    }
+   ]
+  },
+  {
+   "id": "wuding",
+   "zh": "奢延水（無定河）",
+   "kind": "river",
+   "fids": [
+    "river-wuding"
+   ],
+   "aliases": [
+    "朔方水",
+    "生水"
+   ],
+   "quotes": [
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "奢延水注之，水西出奢延縣西南赤沙阜，東北流，《山海經》所謂生水出盂山者也。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "洛川在南，俗因縣土，謂之奢延水，又謂之朔方水矣。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三·河水·注",
+     "text": "奢延水又東，入于河。",
+     "page": "水經注/03",
+     "url": "https://zh.wikisource.org/wiki/水經注/03"
+    },
+    {
+     "part": "name",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷三十七·夏州朔方縣",
+     "text": "無定河一名朔方水亦曰奢延水源出縣南",
+     "page": "太平寰宇記 (四庫全書本)/全覽2",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽2"
+    }
+   ]
+  },
+  {
+   "id": "fen",
+   "zh": "汾水",
+   "kind": "river",
+   "fids": [
+    "river-fen"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·周禮職方氏",
+     "text": "河內曰冀州：其山曰霍，藪曰揚紆，川曰漳，浸曰汾、潞",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷六·汾水·經",
+     "text": "出太原汾陽縣北管涔山，",
+     "page": "水經注/06",
+     "url": "https://zh.wikisource.org/wiki/水經注/06"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷六·汾水·經",
+     "text": "又西至汾陰縣北，西注于河。",
+     "page": "水經注/06",
+     "url": "https://zh.wikisource.org/wiki/水經注/06"
+    }
+   ],
+   "events": [
+    "jinyang-453"
+   ]
+  },
+  {
+   "id": "ji",
+   "zh": "濟水",
+   "kind": "river",
+   "fids": [
+    "river-ji",
+    "river-ji-river"
+   ],
+   "aliases": [
+    "沇水",
+    "泲"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "道沇水，東流為泲，入于河，軼為滎，東出于陶丘北，又東至于荷，又東北會於汶，又北東入于海。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷七·濟水·經",
+     "text": "濟水出河東垣縣東王屋山，爲沇水；",
+     "page": "水經注/07",
+     "url": "https://zh.wikisource.org/wiki/水經注/07"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷八·濟水·經",
+     "text": "又東至乘氏縣西，分爲二：",
+     "page": "水經注/08",
+     "url": "https://zh.wikisource.org/wiki/水經注/08"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷八·濟水·經",
+     "text": "其一水東南流，其一水從縣東北流，入鉅野澤。",
+     "page": "水經注/08",
+     "url": "https://zh.wikisource.org/wiki/水經注/08"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷八·濟水·經",
+     "text": "又東北過甲下邑，入于河。",
+     "page": "水經注/08",
+     "url": "https://zh.wikisource.org/wiki/水經注/08"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷八·濟水·經",
+     "text": "又東至下邳睢陵縣南，入于淮。",
+     "page": "水經注/08",
+     "url": "https://zh.wikisource.org/wiki/水經注/08"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷八·濟水·注",
+     "text": "濟水與泗水，渾濤東南流，至角城，同入淮。《經》書睢陵，誤耳。",
+     "page": "水經注/08",
+     "url": "https://zh.wikisource.org/wiki/水經注/08"
+    }
+   ],
+   "events": [
+    "guanggu-356"
+   ],
+   "differ": [
+    {
+     "note": "濟水所歸：此從禹貢，東北入于海。水經言濟水至乘氏分為二：北支東北過甲下邑，入于河；南支東至下邳睢陵，入于淮。入淮者僅南支；酈注又以經書睢陵為誤，謂與泗水至角城同入淮。",
+     "lead": 0,
+     "others": [
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qin",
+   "zh": "沁水",
+   "kind": "river",
+   "fids": [
+    "river-qin"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷九·沁水·經",
+     "text": "出上黨涅縣謁戾山，",
+     "page": "水經注/09",
+     "url": "https://zh.wikisource.org/wiki/水經注/09"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷九·沁水·經",
+     "text": "又東過武德縣南，又東南至滎陽縣北，東入于河。",
+     "page": "水經注/09",
+     "url": "https://zh.wikisource.org/wiki/水經注/09"
+    }
+   ],
+   "events": [
+    "yongji-608"
+   ]
+  },
+  {
+   "id": "zhang",
+   "zh": "漳水",
+   "kind": "river",
+   "fids": [
+    "river-zhang"
+   ],
+   "aliases": [
+    "濁漳水"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·周禮職方氏",
+     "text": "河內曰冀州：其山曰霍，藪曰揚紆，川曰漳，浸曰汾、潞",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十·濁漳水·經",
+     "text": "出上黨長子縣西發鳩山，",
+     "page": "水經注/10",
+     "url": "https://zh.wikisource.org/wiki/水經注/10"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十·濁漳水·經",
+     "text": "又東北過章武縣西，又東北過平舒縣南，東入海。",
+     "page": "水經注/10",
+     "url": "https://zh.wikisource.org/wiki/水經注/10"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷十·濁漳水·注",
+     "text": "所有巨浪長湍，惟漳水耳。故世人亦謂濁漳爲潞水矣。",
+     "page": "水經注/10",
+     "url": "https://zh.wikisource.org/wiki/水經注/10"
+    }
+   ],
+   "events": [
+    "zhangshui-351",
+    "zhao-south-wall-333",
+    "julu-wushui-207",
+    "siege-of-ye-204",
+    "ye-384",
+    "zhangshui-527"
+   ]
+  },
+  {
+   "id": "dalu-marsh",
+   "zh": "大陸澤",
+   "kind": "lake",
+   "fids": [
+    "lake-dalu-marsh"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "恆、衛既從，大陸既作。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十·濁漳水·注",
+     "text": "鄭玄注《尚書》引《地說》云：大河東北流，過，絳水千里，至大陸爲地腹，如《志》之言大陸在鉅鹿。",
+     "page": "水經注/10",
+     "url": "https://zh.wikisource.org/wiki/水經注/10"
+    }
+   ]
+  },
+  {
+   "id": "sanggan",
+   "zh": "桑乾水",
+   "kind": "river",
+   "fids": [
+    "river-sanggan",
+    "river-sanggan-2",
+    "river-sanggan-3",
+    "river-yongding"
+   ],
+   "aliases": [
+    "㶟水",
+    "治水"
+   ],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十三·㶟水·注",
+     "text": "㶟水又東北流,左會桑乾水，縣西北上下，洪源七輪，謂之桑乾泉，即溹涫水者也。",
+     "page": "水經注/13",
+     "url": "https://zh.wikisource.org/wiki/水經注/13"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷十三·㶟水·注",
+     "text": "南池水又東北注桑乾水，爲㶟水，自下竝受通稱矣。",
+     "page": "水經注/13",
+     "url": "https://zh.wikisource.org/wiki/水經注/13"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷十三·㶟水·注",
+     "text": "㶟水出于累頭山，一曰治水。",
+     "page": "水經注/13",
+     "url": "https://zh.wikisource.org/wiki/水經注/13"
+    }
+   ]
+  },
+  {
+   "id": "luan",
+   "zh": "濡水（灤河）",
+   "kind": "river",
+   "fids": [
+    "river-luan"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十四·濡水·經",
+     "text": "從塞外來，東南過遼西令支縣北，",
+     "page": "水經注/14",
+     "url": "https://zh.wikisource.org/wiki/水經注/14"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十四·濡水·經",
+     "text": "又東南過海陽縣西，南入于海。",
+     "page": "水經注/14",
+     "url": "https://zh.wikisource.org/wiki/水經注/14"
+    }
+   ],
+   "note": "此頁所引水經注稱濡水。讀史方輿紀要卷十七樂安城下注引水經注言濡水，後云「濡河，即灤水也」，所書乃濡河、灤水；所查古籍未見一行並書濡水、灤河而言其為一水者，二名之相繫尚無所據。"
+  },
+  {
+   "id": "liao",
+   "zh": "大遼水",
+   "kind": "river",
+   "fids": [
+    "river-liao"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十四·大遼水·經",
+     "text": "出塞外衛白平山，東南入塞，過遼東襄平縣西。",
+     "page": "水經注/14",
+     "url": "https://zh.wikisource.org/wiki/水經注/14"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十四·大遼水·經",
+     "text": "又東過安市縣西，南入於海。",
+     "page": "水經注/14",
+     "url": "https://zh.wikisource.org/wiki/水經注/14"
+    }
+   ],
+   "events": [
+    "liaodong-campaign"
+   ]
+  },
+  {
+   "id": "daling",
+   "zh": "白狼水（大凌河）",
+   "kind": "river",
+   "fids": [
+    "river-daling"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十四·大遼水·注",
+     "text": "遼水右會白狼水，水出右北平白狼縣東南，北流西北屈，逕廣成縣故城南，王莽之平虜也，俗謂之廣都城。",
+     "page": "水經注/14",
+     "url": "https://zh.wikisource.org/wiki/水經注/14"
+    }
+   ],
+   "note": "大凌河，今名；此頁所引水經注稱白狼水。所查古籍，金史記淩河於弘政、閭陽、興中、永德四縣，明張岱石匱書後集記大淩河之圍，皆未言即白狼水，未見以二名相繫者。"
+  },
+  {
+   "id": "xar-moron",
+   "zh": "饒樂水（西拉木倫）",
+   "kind": "river",
+   "fids": [
+    "river-xar-moron",
+    "river-xiliao"
+   ],
+   "aliases": [
+    "弱落水"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "後漢書",
+     "locator": "烏桓鮮卑列傳·鮮卑",
+     "text": "以季春月大會於饒樂水上，",
+     "page": "後漢書/卷90",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷90"
+    },
+    {
+     "part": "where",
+     "book": "後漢書",
+     "locator": "烏桓鮮卑列傳·鮮卑·李賢注",
+     "text": "水在今營州北",
+     "page": "後漢書/卷90",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷90"
+    },
+    {
+     "part": "name",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷一百七·晉紀二十九·太元十三年·胡三省注",
+     "text": "弱落水卽饒樂水，在奚中。",
+     "page": "資治通鑒 (胡三省音注)/卷107",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷107"
+    },
+    {
+     "part": "event",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷一百七·晉紀二十九·太元十三年",
+     "text": "魏王珪破庫莫奚於弱落水南，",
+     "page": "資治通鑒 (胡三省音注)/卷107",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷107"
+    }
+   ],
+   "note": "西拉木倫，今名；此頁所引之書稱饒樂水，或稱弱落水。所查古籍未見西拉木倫之名，亦未見以二名相繫者。"
+  },
+  {
+   "id": "yalu",
+   "zh": "馬訾水（鴨綠江）",
+   "kind": "river",
+   "fids": [
+    "river-yalu",
+    "river-yalu-2",
+    "river-yalu-3"
+   ],
+   "aliases": [
+    "鴨綠水",
+    "鴨淥水"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷一百八十一·胡三省注引漢書地理志",
+     "text": "班《志》︰玄菟郡西蓋馬縣有馬訾水。",
+     "page": "資治通鑒 (胡三省音注)/卷181",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷181"
+    },
+    {
+     "part": "name",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷一百八十一·胡三省注引新唐書",
+     "text": "《新唐書》︰馬訾水出靺鞨之白山，色若鴨頭，號鴨綠水。",
+     "page": "資治通鑒 (胡三省音注)/卷181",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷181"
+    },
+    {
+     "part": "event",
+     "book": "新唐書",
+     "locator": "卷九十四·薛萬徹傳",
+     "text": "貞觀二十二年，以青丘道行軍總管帥師三萬伐高麗，次鴨淥水，以奇兵襲大行城，與高麗步騎萬余戰，斬虜將所夫孫。",
+     "page": "新唐書/卷094",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷094"
+    }
+   ]
+  },
+  {
+   "id": "luo-river",
+   "zh": "洛水",
+   "kind": "river",
+   "fids": [
+    "river-luo-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "道洛自熊耳，東北會于澗、瀍，又東會于伊，又東北入于河。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十五·洛水·經",
+     "text": "出京兆上洛縣讙舉山，",
+     "page": "水經注/15",
+     "url": "https://zh.wikisource.org/wiki/水經注/15"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十五·洛水·注引地理志",
+     "text": "《地理志》曰：洛出冢嶺山。",
+     "page": "水經注/15",
+     "url": "https://zh.wikisource.org/wiki/水經注/15"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十五·洛水·經",
+     "text": "又東北過鞏縣東，又北入于河。",
+     "page": "水經注/15",
+     "url": "https://zh.wikisource.org/wiki/水經注/15"
+    }
+   ],
+   "events": [
+    "luokou-617",
+    "tongji-canal"
+   ],
+   "differ": [
+    {
+     "note": "洛水所出：此從禹貢，導洛自熊耳。水經言出京兆上洛縣讙舉山；注引地理志言出冢嶺山。",
+     "lead": 0,
+     "others": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wei",
+   "zh": "渭水",
+   "kind": "river",
+   "fids": [
+    "river-wei"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "道渭自鳥鼠同穴，東會于酆，又東至于涇，又東過漆、沮，入于河。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十七·渭水·經",
+     "text": "渭水出隴西首陽縣渭首亭南鳥鼠山，",
+     "page": "水經注/17",
+     "url": "https://zh.wikisource.org/wiki/水經注/17"
+    },
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·周禮職方氏",
+     "text": "正西曰雍州：其山曰嶽，藪曰弦蒲，川曰涇、汭，其浸曰渭、洛",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    }
+   ],
+   "events": [
+    "changan-417",
+    "tw-weishui-626"
+   ]
+  },
+  {
+   "id": "jing",
+   "zh": "涇水",
+   "kind": "river",
+   "fids": [
+    "river-jing"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "弱水既西，涇屬渭汭。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·周禮職方氏",
+     "text": "正西曰雍州：其山曰嶽，藪曰弦蒲，川曰涇、汭，其浸曰渭、洛",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷十九·渭水·注",
+     "text": "渭水又逕平阿侯王譚墓北，冢次有碑，左則涇水注之。",
+     "page": "水經注/19",
+     "url": "https://zh.wikisource.org/wiki/水經注/19"
+    }
+   ],
+   "events": [
+    "dis-earthquake-lantian-35bce"
+   ]
+  },
+  {
+   "id": "dan",
+   "zh": "丹水",
+   "kind": "river",
+   "fids": [
+    "river-dan",
+    "river-dan-2"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十·丹水·經",
+     "text": "出京兆上洛縣西北冢嶺山，",
+     "page": "水經注/20",
+     "url": "https://zh.wikisource.org/wiki/水經注/20"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十·丹水·經",
+     "text": "又東南過商縣南，又東南至于丹水縣，入于均。",
+     "page": "水經注/20",
+     "url": "https://zh.wikisource.org/wiki/水經注/20"
+    }
+   ]
+  },
+  {
+   "id": "jialing",
+   "zh": "西漢水（嘉陵江）",
+   "kind": "river",
+   "fids": [
+    "river-jialing"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十·漾水·注",
+     "text": "又言，隴西西縣，嶓冢山在西，西漢水所出，南入廣魏白水。",
+     "page": "水經注/20",
+     "url": "https://zh.wikisource.org/wiki/水經注/20"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十·漾水·經",
+     "text": "又東南過江州縣東，東南入于江，",
+     "page": "水經注/20",
+     "url": "https://zh.wikisource.org/wiki/水經注/20"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十·漾水·注",
+     "text": "故諸言漢者，多言西漢水至葭萌入漢。",
+     "page": "水經注/20",
+     "url": "https://zh.wikisource.org/wiki/水經注/20"
+    },
+    {
+     "part": "name",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷二百五十六·唐紀七十二·光啓三年·胡三省注",
+     "text": "西漢水出秦州嘉陵谷，亦謂之嘉陵水，東南過葭萌，又東南過閬中。",
+     "page": "資治通鑒 (胡三省音注)/卷256",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷256"
+    }
+   ]
+  },
+  {
+   "id": "ying",
+   "zh": "潁水",
+   "kind": "river",
+   "fids": [
+    "river-ying",
+    "river-ying-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·周禮職方氏",
+     "text": "正南曰荊州：其山曰衡，藪曰雲夢，川曰江、漢，寖曰潁、湛",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十二·潁水·經",
+     "text": "出潁川陽城縣西北少室山，",
+     "page": "水經注/22",
+     "url": "https://zh.wikisource.org/wiki/水經注/22"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十二·潁水·經",
+     "text": "又東南至慎縣東，南入于淮，",
+     "page": "水經注/22",
+     "url": "https://zh.wikisource.org/wiki/水經注/22"
+    }
+   ],
+   "events": [
+    "kunyang-yangguan-23"
+   ]
+  },
+  {
+   "id": "guo-river",
+   "zh": "渦水",
+   "kind": "river",
+   "fids": [
+    "river-guo-river"
+   ],
+   "aliases": [
+    "濄水"
+   ],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十三·陰溝水·經",
+     "text": "東南至沛，爲濄水，",
+     "page": "水經注/23",
+     "url": "https://zh.wikisource.org/wiki/水經注/23"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷二十三·陰溝水·注",
+     "text": "陰溝始亂蒗𦿆，終別于沙，而濄水出焉。",
+     "page": "水經注/23",
+     "url": "https://zh.wikisource.org/wiki/水經注/23"
+    }
+   ]
+  },
+  {
+   "id": "bian-canal",
+   "zh": "汴水（汴渠）",
+   "kind": "river",
+   "fids": [
+    "river-bian-canal"
+   ],
+   "aliases": [
+    "汳水"
+   ],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十三·汳水·經",
+     "text": "出陰溝于浚儀縣北，",
+     "page": "水經注/23",
+     "url": "https://zh.wikisource.org/wiki/水經注/23"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十三·汳水·經",
+     "text": "又東至梁郡蒙縣，爲獲水，餘波南入睢陽城中，",
+     "page": "水經注/23",
+     "url": "https://zh.wikisource.org/wiki/水經注/23"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷二十三·陰溝水·注",
+     "text": "其川流之會左瀆東導者，即汳水也，蓋津源之變名矣。",
+     "page": "水經注/23",
+     "url": "https://zh.wikisource.org/wiki/水經注/23"
+    },
+    {
+     "part": "name",
+     "book": "宋史",
+     "locator": "河渠志三·汴河·張洎言",
+     "text": "邲又音汳，即「汴」字，古人避「反」字，改從「汴」字。",
+     "page": "宋史/卷093",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷093"
+    },
+    {
+     "part": "event",
+     "book": "後漢書",
+     "locator": "顯宗孝明帝紀·永平十二年",
+     "text": "夏四月，遣將作謁者王吳修汴渠，自滎陽至于千乘海口。",
+     "page": "後漢書/卷2",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷2"
+    }
+   ],
+   "events": [
+    "zu-ti-north"
+   ]
+  },
+  {
+   "id": "si-river",
+   "zh": "泗水",
+   "kind": "river",
+   "fids": [
+    "river-si-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·周禮職方氏",
+     "text": "正東曰青州：其山曰沂，藪曰孟諸，川曰淮、泗，寖曰沂、沭",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十五·泗水·經",
+     "text": "出魯卞縣北山，",
+     "page": "水經注/25",
+     "url": "https://zh.wikisource.org/wiki/水經注/25"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十五·泗水·經",
+     "text": "又東南入于淮。",
+     "page": "水經注/25",
+     "url": "https://zh.wikisource.org/wiki/水經注/25"
+    }
+   ],
+   "events": [
+    "pengcheng-205",
+    "xiapi",
+    "huaibei-loss",
+    "lvliang-467"
+   ]
+  },
+  {
+   "id": "yi",
+   "zh": "沂水",
+   "kind": "river",
+   "fids": [
+    "river-yi"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "淮、沂其乂，蒙、羽其藝。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十五·沂水·經",
+     "text": "出泰山蓋縣艾山，",
+     "page": "水經注/25",
+     "url": "https://zh.wikisource.org/wiki/水經注/25"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十五·沂水·經",
+     "text": "又南過良城縣西，又南過下邳縣西，南入于泗。",
+     "page": "水經注/25",
+     "url": "https://zh.wikisource.org/wiki/水經注/25"
+    }
+   ],
+   "events": [
+    "xiapi"
+   ]
+  },
+  {
+   "id": "daye-marsh",
+   "zh": "大野澤",
+   "kind": "lake",
+   "fids": [
+    "lake-daye-marsh"
+   ],
+   "to": 943,
+   "aliases": [
+    "鉅野澤",
+    "鉅野"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "大野既豬，東原厎平。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷八·濟水·經",
+     "text": "其一水東南流，其一水從縣東北流，入鉅野澤。",
+     "page": "水經注/08",
+     "url": "https://zh.wikisource.org/wiki/水經注/08"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷八·濟水·注",
+     "text": "城之所在，則鉅野澤也。衍東北出爲大野矣。",
+     "page": "水經注/08",
+     "url": "https://zh.wikisource.org/wiki/水經注/08"
+    },
+    {
+     "part": "event",
+     "book": "史記",
+     "locator": "河渠書",
+     "text": "今天子元光之中，而河決於瓠子，東南注鉅野，通於淮、泗。",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    }
+   ],
+   "events": [
+    "cy-yuantianyouren",
+    "dis-flood-huzi-109bce"
+   ]
+  },
+  {
+   "id": "han",
+   "zh": "漢水（沔水）",
+   "kind": "river",
+   "fids": [
+    "river-han",
+    "river-han-2",
+    "river-han-3",
+    "river-han-4"
+   ],
+   "aliases": [
+    "漾",
+    "滄浪之水"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "嶓冢道漾，東流為漢，又東為滄浪之水，過三澨，至于大別，南入于江，東匯澤為彭蠡，東為北江，入于海。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十七·沔水·經",
+     "text": "沔水出武都沮縣東狼谷中。",
+     "page": "水經注/27",
+     "url": "https://zh.wikisource.org/wiki/水經注/27"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十·漾水·經",
+     "text": "出隴西氐道縣嶓冢山，東至武都沮縣爲漢水，",
+     "page": "水經注/20",
+     "url": "https://zh.wikisource.org/wiki/水經注/20"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷二十八·沔水·注引禹貢",
+     "text": "余按《尚書‧禹貢》言：導漾水，東流爲漢，又東爲滄浪之水。",
+     "page": "水經注/28",
+     "url": "https://zh.wikisource.org/wiki/水經注/28"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷二十七·沔水·注引如淳",
+     "text": "故如淳曰：此方人謂漢水爲沔水。",
+     "page": "水經注/27",
+     "url": "https://zh.wikisource.org/wiki/水經注/27"
+    }
+   ],
+   "events": [
+    "wu-enters-ying",
+    "liqiu-27",
+    "hanzhong-campaign",
+    "fancheng"
+   ]
+  },
+  {
+   "id": "yu-river-wan",
+   "zh": "淯水",
+   "kind": "river",
+   "fids": [
+    "river-yu-river-wan"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十一·淯水·經",
+     "text": "出弘農盧氏縣支離山，東南過南陽西鄂縣西北，又東過宛縣南，",
+     "page": "水經注/31",
+     "url": "https://zh.wikisource.org/wiki/水經注/31"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十一·淯水·經",
+     "text": "南入于沔。",
+     "page": "水經注/31",
+     "url": "https://zh.wikisource.org/wiki/水經注/31"
+    }
+   ]
+  },
+  {
+   "id": "huai",
+   "zh": "淮水",
+   "kind": "river",
+   "fids": [
+    "river-huai",
+    "river-huai-2",
+    "river-huai-river",
+    "river-hudi",
+    "river-hudi-2"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "道淮自桐柏，東會于泗、沂，東入于海。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十·淮水·經",
+     "text": "淮水出南陽平氏縣胎簪山，東北過桐柏山，",
+     "page": "水經注/30",
+     "url": "https://zh.wikisource.org/wiki/水經注/30"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十·淮水·經",
+     "text": "又東至廣陵淮浦縣，入于海。",
+     "page": "水經注/30",
+     "url": "https://zh.wikisource.org/wiki/水經注/30"
+    }
+   ],
+   "events": [
+    "fei-river",
+    "feishui-luojian-383",
+    "zhongli-507",
+    "tw-qingkou-897",
+    "dis-drought-tang-953",
+    "shaoxing-peace"
+   ]
+  },
+  {
+   "id": "han-canal",
+   "zh": "中瀆水（邗溝）",
+   "kind": "river",
+   "fids": [
+    "river-han-canal"
+   ],
+   "aliases": [
+    "韓江",
+    "邗溟溝"
+   ],
+   "quotes": [
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十·淮水·注",
+     "text": "縣有中瀆水，首受江于廣陵郡之江都縣，縣城臨江，應劭《地理風俗記》曰：縣爲一都之會，故曰江都也。縣有江水祠，俗謂之伍相廟也。子胥但配食耳，歲三祭，與五嶽同。舊江水道也。昔吳將伐齊，北霸中國，自廣陵城東南築邗城，城下掘深溝，謂之韓江，亦曰邗溟溝，自江東北逋射陽湖。",
+     "page": "水經注/30",
+     "url": "https://zh.wikisource.org/wiki/水經注/30"
+    },
+    {
+     "part": "name",
+     "book": "困學紀聞（維基文庫點校本）",
+     "locator": "卷二·書·王應麟按",
+     "text": "《左氏傳·哀九年》吳城邗溝通江淮，註云：「今廣陵韓江。」此自江入淮之道也。",
+     "page": "困學紀聞 (維基文庫點校本)/卷02",
+     "url": "https://zh.wikisource.org/wiki/困學紀聞_(維基文庫點校本)/卷02"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十·淮水·經",
+     "text": "又東過淮陰縣北，中瀆水出白馬湖，東北注之。",
+     "page": "水經注/30",
+     "url": "https://zh.wikisource.org/wiki/水經注/30"
+    }
+   ]
+  },
+  {
+   "id": "sheyang-lake",
+   "zh": "射陽湖",
+   "kind": "lake",
+   "fids": [
+    "lake-sheyang-lake"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十·淮水·注",
+     "text": "舊道東北出，至博芝、射陽二湖，西北出夾邪，乃至山陽矣。",
+     "page": "水經注/30",
+     "url": "https://zh.wikisource.org/wiki/水經注/30"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十·淮水·注",
+     "text": "昔吳將伐齊，北霸中國，自廣陵城東南築邗城，城下掘深溝，謂之韓江，亦曰邗溟溝，自江東北逋射陽湖。",
+     "page": "水經注/30",
+     "url": "https://zh.wikisource.org/wiki/水經注/30"
+    }
+   ]
+  },
+  {
+   "id": "fei-river",
+   "zh": "肥水",
+   "kind": "river",
+   "fids": [
+    "river-fei-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十二·肥水·經",
+     "text": "出九江成德縣廣陽鄉西，",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十二·肥水·經",
+     "text": "北過其縣西，北入芍陂。",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十二·肥水·經",
+     "text": "北入于淮。",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    }
+   ],
+   "events": [
+    "fei-river",
+    "feishui-furong-383",
+    "feishui-zhuxu-383",
+    "hefei-506",
+    "shouyang-573"
+   ]
+  },
+  {
+   "id": "shao-reservoir",
+   "zh": "芍陂",
+   "kind": "lake",
+   "fids": [
+    "lake-shao-reservoir"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十二·肥水·經",
+     "text": "北過其縣西，北入芍陂。",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十二·沘水·注",
+     "text": "淠水又西北分爲二水，芍陂出焉。",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    },
+    {
+     "part": "event",
+     "book": "三國志",
+     "locator": "魏書·武帝紀",
+     "text": "置揚州郡縣長吏，開芍陂屯田。",
+     "page": "三國志/卷01",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷01"
+    }
+   ]
+  },
+  {
+   "id": "fu-river",
+   "zh": "涪水",
+   "kind": "river",
+   "fids": [
+    "river-fu-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十二·涪水·經",
+     "text": "出廣魏涪縣西北，",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十二·涪水·注",
+     "text": "涪水出廣漢屬國剛氐道徼外，東南流逕涪縣西，王莽之統睦矣。",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    }
+   ]
+  },
+  {
+   "id": "chang-jiang",
+   "zh": "江水（長江）",
+   "kind": "river",
+   "fids": [
+    "river-chang-jiang",
+    "river-chang-jiang-2",
+    "river-yangtze",
+    "river-yangtze-2",
+    "river-yangtze-3"
+   ],
+   "aliases": [
+    "大江"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "崏山道江，東別為沱，又東至于醴，過九江，至于東陵，東迆北會于匯，東為中江，入于海。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十三·江水·經",
+     "text": "岷山在蜀郡氐道縣，大江所出，東南過其縣北。",
+     "page": "水經注/33",
+     "url": "https://zh.wikisource.org/wiki/水經注/33"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十三·江水·注引益州記",
+     "text": "《益州記》曰：大江泉源，即今所聞，始發羊膊嶺下，緣崖散漫，小水百數，殆未濫觴矣。",
+     "page": "水經注/33",
+     "url": "https://zh.wikisource.org/wiki/水經注/33"
+    },
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·周禮職方氏",
+     "text": "正南曰荊州：其山曰衡，藪曰雲夢，川曰江、漢，寖曰潁、湛",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十五·江水·注",
+     "text": "大江右岸有厭里口、安樂浦，從此至武昌，尚方作部諸屯相接，枕帶長江，",
+     "page": "水經注/35",
+     "url": "https://zh.wikisource.org/wiki/水經注/35"
+    }
+   ],
+   "events": [
+    "dis-earthquake-qianwei-26bce",
+    "jingmen-35",
+    "red-cliffs",
+    "chibi-jiangling-209",
+    "wuzhu-south-1129"
+   ]
+  },
+  {
+   "id": "min",
+   "zh": "岷江",
+   "kind": "river",
+   "fids": [
+    "river-min",
+    "river-min-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十三·江水·經",
+     "text": "岷山在蜀郡氐道縣，大江所出，東南過其縣北。",
+     "page": "水經注/33",
+     "url": "https://zh.wikisource.org/wiki/水經注/33"
+    },
+    {
+     "part": "name",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷三·周紀三·赧王四年·胡三省注",
+     "text": "江水出蜀郡湔氐道之岷山，故謂之岷江。",
+     "page": "資治通鑒 (胡三省音注)/卷003",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷003"
+    },
+    {
+     "part": "course",
+     "book": "吳船錄",
+     "locator": "卷上·永康軍",
+     "text": "其下岷江。江自山中出，至此始盛壯。對江即岷山。",
+     "page": "吳船錄",
+     "url": "https://zh.wikisource.org/wiki/吳船錄"
+    },
+    {
+     "part": "course",
+     "book": "吳船錄",
+     "locator": "卷上·嘉州",
+     "text": "嘉為眾水之會，導江、沫水與岷江，皆合於山下，南流以下犍為。",
+     "page": "吳船錄",
+     "url": "https://zh.wikisource.org/wiki/吳船錄"
+    },
+    {
+     "part": "name",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十七·岳州·巴陵縣",
+     "text": "巴陵城，對三江口。岷江為西江，灃江為中江，湘江為南江。",
+     "page": "元和郡縣圖志/卷27",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷27"
+    },
+    {
+     "part": "what",
+     "book": "資治通鑑",
+     "locator": "卷三·周紀三·赧王四年·張儀說楚王",
+     "text": "秦西有巴、蜀，治船積粟，浮岷江而下",
+     "page": "資治通鑑/卷003",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷003"
+    }
+   ],
+   "events": [
+    "qin-dujiangyan-250"
+   ]
+  },
+  {
+   "id": "tuo",
+   "zh": "雒水（沱江）",
+   "kind": "river",
+   "fids": [
+    "river-tuo"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十一·雒縣",
+     "text": "本漢舊縣也，屬廣漢郡，縣南有雒水因以為名。",
+     "page": "元和郡縣圖志/卷31",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷31"
+    },
+    {
+     "part": "course",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十一·雒縣",
+     "text": "雒水，在縣東一里。",
+     "page": "元和郡縣圖志/卷31",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷31"
+    }
+   ],
+   "note": "沱江，今名；此頁所引元和郡縣圖志稱雒水。所查古籍所記沱江皆他水，未見以沱江稱此水者。"
+  },
+  {
+   "id": "ruxu-river",
+   "zh": "濡須水",
+   "kind": "river",
+   "fids": [
+    "river-ruxu-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷六十六·漢紀五十八·建安十七年·胡三省注",
+     "text": "余據濡須水出巢湖，在今無爲軍北二十五里，濡須塢在今巢縣東南四十里。",
+     "page": "資治通鑒 (胡三省音注)/卷066",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷066"
+    },
+    {
+     "part": "what",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷六十六·漢紀五十八·建安十七年·胡三省注引杜佑",
+     "text": "杜佑曰：濡須水，在歷陽西南百八十里。",
+     "page": "資治通鑒 (胡三省音注)/卷066",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷066"
+    },
+    {
+     "part": "event",
+     "book": "資治通鑑",
+     "locator": "卷六十六·漢紀五十八·建安十七年",
+     "text": "呂蒙聞曹操欲東兵，說孫權夾濡須水口立塢。",
+     "page": "資治通鑑/卷066",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷066"
+    },
+    {
+     "part": "event",
+     "book": "三國志",
+     "locator": "吳書·吳主傳",
+     "text": "聞曹公將來侵，作濡須塢。",
+     "page": "三國志/卷47",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+    },
+    {
+     "part": "event",
+     "book": "三國志",
+     "locator": "吳書·吳主傳",
+     "text": "十八年正月，曹公攻濡須，權與相拒月餘。",
+     "page": "三國志/卷47",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷47"
+    }
+   ]
+  },
+  {
+   "id": "chao-lake",
+   "zh": "巢湖",
+   "kind": "lake",
+   "fids": [
+    "lake-chao-lake"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十九·沔水·注",
+     "text": "江水自濡須口又東，左會柵口，水導巢湖，東逕烏上城北，又東逕南譙僑郡城南，又東絶塘，逕附農山北，又東，左會清溪水。",
+     "page": "水經注/29",
+     "url": "https://zh.wikisource.org/wiki/水經注/29"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十二·施水·注",
+     "text": "施水又東逕湖口戍，東注巢湖，謂之施口也。",
+     "page": "水經注/32",
+     "url": "https://zh.wikisource.org/wiki/水經注/32"
+    },
+    {
+     "part": "event",
+     "book": "水經注",
+     "locator": "卷二十九·沔水·注",
+     "text": "昔諸葛恪帥師作東興堤以遏巢湖，傍山築城，使將軍全端、留畧等，各以千人守之。",
+     "page": "水經注/29",
+     "url": "https://zh.wikisource.org/wiki/水經注/29"
+    },
+    {
+     "part": "event",
+     "book": "三國志",
+     "locator": "蜀書·諸葛亮傳·裴松之注引漢晉春秋",
+     "text": "四越巢湖不成",
+     "page": "三國志/卷35",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷35"
+    }
+   ]
+  },
+  {
+   "id": "pengli-marsh",
+   "zh": "彭蠡澤",
+   "kind": "lake",
+   "fids": [
+    "lake-pengli-marsh"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "彭蠡既豬，陽鳥逌居。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十九·沔水·經",
+     "text": "與江合流，又東過彭蠡澤。",
+     "page": "水經注/29",
+     "url": "https://zh.wikisource.org/wiki/水經注/29"
+    },
+    {
+     "part": "event",
+     "book": "史記",
+     "locator": "孫子吳起列傳",
+     "text": "昔三苗氏左洞庭，右彭蠡，德義不修，禹滅之。",
+     "page": "史記/卷065",
+     "url": "https://zh.wikisource.org/wiki/史記/卷065"
+    }
+   ]
+  },
+  {
+   "id": "zhenze-lake-tai",
+   "zh": "震澤（太湖）",
+   "kind": "lake",
+   "fids": [
+    "lake-zhenze-lake-tai"
+   ],
+   "aliases": [
+    "五湖"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "三江既入，震澤厎定。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二十九·沔水·注",
+     "text": "蓋言江水經緯五湖而苞注太湖也。",
+     "page": "水經注/29",
+     "url": "https://zh.wikisource.org/wiki/水經注/29"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷二十九·沔水·注",
+     "text": "范蠡滅吳，返至五湖而辭越。斯乃太湖之兼攝通稱也。",
+     "page": "水經注/29",
+     "url": "https://zh.wikisource.org/wiki/水經注/29"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷二十九·沔水·注",
+     "text": "韋昭曰：五湖，今太湖也。《尚書》謂之震澤。",
+     "page": "水經注/29",
+     "url": "https://zh.wikisource.org/wiki/水經注/29"
+    },
+    {
+     "part": "name",
+     "book": "避暑録話",
+     "locator": "卷下",
+     "text": "孔氏本未嘗至吳，故其解北江，以爲自彭蠡江分爲三，入震澤爲北江入海，不知北江本與震澤相通，以太湖爲震澤亦非是。",
+     "page": "避暑録話",
+     "url": "https://zh.wikisource.org/wiki/避暑録話"
+    },
+    {
+     "part": "name",
+     "book": "避暑録話",
+     "locator": "卷下",
+     "text": "既以具區爲澤藪，則震澤即具區也。太湖乃五湖之總名耳。",
+     "page": "避暑録話",
+     "url": "https://zh.wikisource.org/wiki/避暑録話"
+    },
+    {
+     "part": "name",
+     "book": "避暑録話",
+     "locator": "卷下",
+     "text": "今平望八尺震澤之間水彌漫而極淺，與太湖相接而非太湖，",
+     "page": "避暑録話",
+     "url": "https://zh.wikisource.org/wiki/避暑録話"
+    }
+   ],
+   "differ": [
+    {
+     "note": "震澤與太湖：此從水經注，注引韋昭「五湖，今太湖也」，又云「《尚書》謂之震澤」，以震澤為太湖。葉夢得避暑録話以為「以太湖爲震澤亦非是」，「既以具區爲澤藪，則震澤即具區也。太湖乃五湖之總名耳」，又謂「今平望八尺震澤之間水彌漫而極淺，與太湖相接而非太湖」。",
+     "lead": 3,
+     "others": [
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yunmeng-marsh",
+   "zh": "雲夢澤",
+   "kind": "lake",
+   "fids": [
+    "marsh-yunmeng-marsh"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "九江孔殷，沱、灊既道，雲夢，土作乂。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·周禮職方氏",
+     "text": "正南曰荊州：其山曰衡，藪曰雲夢，川曰江、漢，寖曰潁、湛",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志下",
+     "text": "江陵，故郢都，西通巫、巴，東有雲夢之饒，亦一都會也。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    }
+   ]
+  },
+  {
+   "id": "dongting",
+   "zh": "洞庭",
+   "kind": "lake",
+   "fids": [
+    "lake-dongting"
+   ],
+   "aliases": [
+    "洞庭湖"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "史記",
+     "locator": "孫子吳起列傳",
+     "text": "昔三苗氏左洞庭，右彭蠡，德義不修，禹滅之。",
+     "page": "史記/卷065",
+     "url": "https://zh.wikisource.org/wiki/史記/卷065"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十八·湘水·注引湘中記",
+     "text": "羅君章《湘中記》曰：湘水之出于陽朔，則觴爲之舟；至洞庭，日月若出入于其中也。",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十八·資水·注",
+     "text": "湖，即洞庭湖也。",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    }
+   ]
+  },
+  {
+   "id": "danyang-lake",
+   "zh": "丹陽湖",
+   "kind": "lake",
+   "fids": [
+    "lake-danyang-lake"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十八·宣州當塗縣",
+     "text": "丹陽湖，在縣東南七十九里。",
+     "page": "元和郡縣圖志/卷28",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷28"
+    }
+   ]
+  },
+  {
+   "id": "xiang",
+   "zh": "湘水",
+   "kind": "river",
+   "fids": [
+    "river-xiang"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十八·湘水·經",
+     "text": "出零陵始安縣陽海山，",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十八·湘水·經",
+     "text": "又北至巴丘山，入于江。",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    }
+   ],
+   "events": [
+    "sanjun-215"
+   ]
+  },
+  {
+   "id": "zi-river",
+   "zh": "資水",
+   "kind": "river",
+   "fids": [
+    "river-zi-river"
+   ],
+   "aliases": [
+    "茱萸江"
+   ],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十八·資水·經",
+     "text": "出零陵都梁縣路山，",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十八·資水·經",
+     "text": "又東與沅水合于湖中，東北入于江也。",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十八·資水·注",
+     "text": "茱萸江又東逕益陽縣北，又謂之資水。",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    }
+   ]
+  },
+  {
+   "id": "bei",
+   "zh": "溱水（北江）",
+   "kind": "river",
+   "fids": [
+    "river-bei"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十八·溱水·經",
+     "text": "出桂陽臨武縣南，繞城西北屈東流，",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十八·溱水·經",
+     "text": "東至曲江縣安聶邑東，屈西南流，",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十八·溱水·注",
+     "text": "利水南注東江，東江又西注于北江，謂之東江口。溱水自此，有始興大庾之名，而南入湞陽縣也。",
+     "page": "水經注/38",
+     "url": "https://zh.wikisource.org/wiki/水經注/38"
+    }
+   ]
+  },
+  {
+   "id": "gan",
+   "zh": "贛水",
+   "kind": "river",
+   "fids": [
+    "river-gan",
+    "river-gan-2"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十九·贛水·經",
+     "text": "出豫章南野縣，西北過贛縣東，",
+     "page": "水經注/39",
+     "url": "https://zh.wikisource.org/wiki/水經注/39"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十九·贛水·注引山海經",
+     "text": "《山海經》曰：贛水出聶都山，東北流注于江，入彭澤西也。",
+     "page": "水經注/39",
+     "url": "https://zh.wikisource.org/wiki/水經注/39"
+    }
+   ],
+   "differ": [
+    {
+     "note": "贛水所出：此從水經，出豫章南野縣。注引山海經言出聶都山，所記乃其發源之山名，非另一說。",
+     "lead": 0,
+     "others": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fuchun",
+   "zh": "浙江（錢塘江）",
+   "kind": "river",
+   "fids": [
+    "river-fuchun",
+    "river-fuchun-2",
+    "river-fuchun-3"
+   ],
+   "aliases": [
+    "漸江水",
+    "漸江"
+   ],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷四十·漸江水·經",
+     "text": "出三天子都，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷四十·漸江水·經",
+     "text": "北過餘杭，東入于海。",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷四十·漸江水·注",
+     "text": "浙江又北逕歙縣，東與一小溪合。",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷四十·漸江水·注引山海經",
+     "text": "《山海經》謂之浙江也。",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "name",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十八·歙州休寧縣",
+     "text": "漸江，一名浙江，源出縣東南橫鄣山，東流經歙縣，又東南入睦州界。",
+     "page": "元和郡縣圖志/卷28",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷28"
+    },
+    {
+     "part": "name",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷九十三·杭州錢塘縣·引虞喜志林",
+     "text": "錢塘江口浙山正居江中潮水投山下折而曲一云江有反濤水勢折歸故云浙江",
+     "page": "太平寰宇記 (四庫全書本)/全覽4",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽4"
+    },
+    {
+     "part": "event",
+     "book": "史記",
+     "locator": "秦始皇本紀",
+     "text": "臨浙江，水波惡，乃西百二十里從狹中渡。",
+     "page": "史記/卷006",
+     "url": "https://zh.wikisource.org/wiki/史記/卷006"
+    }
+   ],
+   "events": [
+    "sun-ce-jiangdong-195",
+    "jiangnan-590"
+   ]
+  },
+  {
+   "id": "yuan",
+   "zh": "沅水",
+   "kind": "river",
+   "fids": [
+    "river-yuan",
+    "river-yuan-2",
+    "river-yuan-3",
+    "river-yuan-4",
+    "river-yuan-5"
+   ],
+   "aliases": [
+    "旁溝水"
+   ],
+   "quotes": [
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十七·沅水·經",
+     "text": "出牂柯且蘭縣，爲旁溝水，又東至鐔成縣，爲沅水，東逕無陽縣，",
+     "page": "水經注/37",
+     "url": "https://zh.wikisource.org/wiki/水經注/37"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十七·沅水·經",
+     "text": "又東至長沙下雋縣西，北入于江。",
+     "page": "水經注/37",
+     "url": "https://zh.wikisource.org/wiki/水經注/37"
+    }
+   ]
+  },
+  {
+   "id": "yi-river-qing",
+   "zh": "夷水",
+   "kind": "river",
+   "fids": [
+    "river-yi-river-qing"
+   ],
+   "aliases": [
+    "清江"
+   ],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十七·夷水·經",
+     "text": "出巴郡魚復縣江，",
+     "page": "水經注/37",
+     "url": "https://zh.wikisource.org/wiki/水經注/37"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十七·夷水·注",
+     "text": "夷水，即佷山清江也。",
+     "page": "水經注/37",
+     "url": "https://zh.wikisource.org/wiki/水經注/37"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十七·夷水·注",
+     "text": "蜀人見其澄清，因名清江也。",
+     "page": "水經注/37",
+     "url": "https://zh.wikisource.org/wiki/水經注/37"
+    }
+   ]
+  },
+  {
+   "id": "wu",
+   "zh": "延江水（烏江）",
+   "kind": "river",
+   "fids": [
+    "river-wu",
+    "river-wu-2",
+    "river-wu-3"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·延江水·經",
+     "text": "出犍爲南廣縣，東至牂柯鄨縣，又東屈北流，",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·延江水·經",
+     "text": "至巴郡涪陵縣，注更始水，",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    }
+   ],
+   "note": "烏江，今名；此頁所引水經注稱延江水。所查古籍所記烏江多為和州烏江；續資治通鑑記元時播州楊萬戶引兵至烏江峰，八番元帥破賊於烏江北岸，明季南略記自遵義經烏江，皆此水，然未見與延江相繫者。"
+  },
+  {
+   "id": "dadu",
+   "zh": "沫水（大渡河）",
+   "kind": "river",
+   "fids": [
+    "river-dadu"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·沫水·經",
+     "text": "出廣柔徼外，",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·青衣水·注",
+     "text": "縣有蒙山，青衣水所發，東逕其縣，沫水會于越巂郡之靈關道。",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "event",
+     "book": "史記",
+     "locator": "河渠書",
+     "text": "蜀守冰鑿離碓，辟沫水之害，穿二江成都之中。",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    },
+    {
+     "part": "name",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷七十四·嘉州羅目縣",
+     "text": "大渡河一名沫水在縣南一百八十歩源出嶲州界來經縣東入龍遊縣界",
+     "page": "太平寰宇記 (四庫全書本)/全覽3",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽3"
+    },
+    {
+     "part": "course",
+     "book": "吳船錄",
+     "locator": "卷上·嘉州",
+     "text": "沫水合大渡河由雅州而來，直搗山壁，灘瀧險惡，號舟楫至危之地。",
+     "page": "吳船錄",
+     "url": "https://zh.wikisource.org/wiki/吳船錄"
+    }
+   ],
+   "events": [
+    "qin-dujiangyan-250"
+   ],
+   "differ": [
+    {
+     "note": "沫水與大渡河：此從太平寰宇記，嘉州羅目縣下云「大渡河一名沫水」，以為一水。吳船錄云「沫水合大渡河由雅州而來」，以為二水相合。",
+     "lead": 3,
+     "others": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yalong",
+   "zh": "若水（雅礱江）",
+   "kind": "river",
+   "fids": [
+    "river-yalong"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·若水·經",
+     "text": "出蜀郡旄牛徼外，東南至故關，爲若水也。",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·若水·經",
+     "text": "又東北至僰道縣，入于江。",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    }
+   ],
+   "note": "雅礱江，今名；此頁所引水經注稱若水。古本竹書紀年輯校引朱右曾云「今四川打箭爐廳西南二百八十里有鴉龍江，卽古若水」。"
+  },
+  {
+   "id": "jinsha",
+   "zh": "瀘水（金沙江）",
+   "kind": "river",
+   "fids": [
+    "river-jinsha",
+    "river-jinsha-2"
+   ],
+   "aliases": [
+    "瀘江"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "水經注",
+     "locator": "卷三十六·若水·注引益州記",
+     "text": "《益州記》曰：瀘水源出曲羅巂，下三百里曰瀘水。",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷三十六·若水·注",
+     "text": "瀘水又下合諸水，而總其目焉，故有瀘江之名矣。",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "event",
+     "book": "三國志",
+     "locator": "蜀書·諸葛亮傳·出師表",
+     "text": "故五月渡瀘，深入不毛",
+     "page": "三國志/卷35",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷35"
+    },
+    {
+     "part": "event",
+     "book": "後漢書",
+     "locator": "南蠻西南夷列傳",
+     "text": "尙軍遂度瀘水，入益州界。",
+     "page": "後漢書/卷86",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷86"
+    },
+    {
+     "part": "name",
+     "book": "讀史方輿紀要",
+     "locator": "卷一百十三·雲南一·金沙江",
+     "text": "西南而合瀘水，於是金沙江亦兼瀘水之名。",
+     "page": "讀史方輿紀要/卷一百十三",
+     "url": "https://zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三"
+    }
+   ]
+  },
+  {
+   "id": "xun",
+   "zh": "鬱水（西江）",
+   "kind": "river",
+   "fids": [
+    "river-xi",
+    "river-xi-2",
+    "river-xi-3",
+    "river-xi-4",
+    "river-xi-5",
+    "river-xi-6",
+    "river-xun",
+    "river-yong",
+    "river-yu"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·溫水·經",
+     "text": "又東至鬱林廣鬱縣，爲鬱水，",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十七·泿水·注",
+     "text": "鬱水自鬱林之阿林縣，東逕猛陵縣。",
+     "page": "水經注/37",
+     "url": "https://zh.wikisource.org/wiki/水經注/37"
+    },
+    {
+     "part": "name",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十四·康州悅城縣",
+     "text": "鬱水，一名西江水，經縣南，去縣十步。",
+     "page": "元和郡縣圖志/卷34",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷34"
+    }
+   ]
+  },
+  {
+   "id": "nanpan",
+   "zh": "牂柯江（南盤江）",
+   "kind": "river",
+   "fids": [
+    "river-nanpan"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "史記",
+     "locator": "西南夷列傳",
+     "text": "夜郎者，臨牂柯江，江廣百餘步，足以行船。",
+     "page": "史記/卷116",
+     "url": "https://zh.wikisource.org/wiki/史記/卷116"
+    },
+    {
+     "part": "course",
+     "book": "史記",
+     "locator": "西南夷列傳",
+     "text": "道西北牂柯，牂柯江廣數里，出番禺城下",
+     "page": "史記/卷116",
+     "url": "https://zh.wikisource.org/wiki/史記/卷116"
+    }
+   ],
+   "note": "此頁所引史記稱牂柯江。所查古籍未見南盤江之名，亦未見以牂柯江為此水之文，二名之相繫尚無所據。"
+  },
+  {
+   "id": "hongshui",
+   "zh": "牂柯江（紅水河）",
+   "kind": "river",
+   "fids": [
+    "river-hongshui"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "史記",
+     "locator": "西南夷列傳",
+     "text": "夜郎者，臨牂柯江，江廣百餘步，足以行船。",
+     "page": "史記/卷116",
+     "url": "https://zh.wikisource.org/wiki/史記/卷116"
+    },
+    {
+     "part": "course",
+     "book": "史記",
+     "locator": "西南夷列傳",
+     "text": "道西北牂柯，牂柯江廣數里，出番禺城下",
+     "page": "史記/卷116",
+     "url": "https://zh.wikisource.org/wiki/史記/卷116"
+    }
+   ],
+   "note": "此頁所引史記稱牂柯江。所查古籍未見紅水河之名，亦未見以牂柯江為此水之文，二名之相繫尚無所據。"
+  },
+  {
+   "id": "liu",
+   "zh": "潭水（柳江）",
+   "kind": "river",
+   "fids": [
+    "river-liu",
+    "river-rong"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·溫水·注",
+     "text": "又東入阿林縣，潭水注之，水出武陵郡鐔成縣玉山，東流逕鬱林郡潭中縣，周水自西南來注之。",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·溫水·注",
+     "text": "潭水又逕中留縣東、阿林縣西，右入鬱水。",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十六·存水·經",
+     "text": "又東北至潭中縣，注于潭。",
+     "page": "水經注/36",
+     "url": "https://zh.wikisource.org/wiki/水經注/36"
+    },
+    {
+     "part": "course",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十七·柳州龍城縣",
+     "text": "潭水，在縣西十里。龍溪水，經縣南，入潭水。",
+     "page": "元和郡縣圖志/卷37",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷37"
+    },
+    {
+     "part": "course",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十七·柳州馬平縣",
+     "text": "潭水，東去縣二百步。",
+     "page": "元和郡縣圖志/卷37",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷37"
+    },
+    {
+     "part": "course",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十七·柳州馬平縣",
+     "text": "柳江，在縣南三十步。",
+     "page": "元和郡縣圖志/卷37",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷37"
+    },
+    {
+     "part": "name",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十七·柳州",
+     "text": "貞觀八年改為柳州，因柳江為名。",
+     "page": "元和郡縣圖志/卷37",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷37"
+    }
+   ],
+   "differ": [
+    {
+     "note": "水經注稱此水全程為潭水，出鐔成，經潭中縣，入鬱水。元和郡縣圖志於龍城、馬平二縣下皆記潭水，又於馬平縣下別記柳江，未言二者為一水，亦未言為二水；柳州因柳江得名。",
+     "lead": 0,
+     "others": [
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lancang",
+   "zh": "蘭倉水（瀾滄江）",
+   "kind": "river",
+   "fids": [
+    "river-lancang"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "後漢書",
+     "locator": "南蠻西南夷列傳",
+     "text": "始通博南山，度蘭倉水。",
+     "page": "後漢書/卷86",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷86"
+    },
+    {
+     "part": "event",
+     "book": "後漢書",
+     "locator": "南蠻西南夷列傳",
+     "text": "度蘭倉，爲它人。",
+     "page": "後漢書/卷86",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷86"
+    },
+    {
+     "part": "name",
+     "book": "讀史方輿紀要",
+     "locator": "卷一百十三·雲南一·瀾滄江",
+     "text": "瀾滄江出吐蕃嵯和哥甸鹿石山。一名鹿滄江，亦曰浪滄江，亦作蘭倉水。",
+     "page": "讀史方輿紀要/卷一百十三",
+     "url": "https://zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三"
+    }
+   ]
+  },
+  {
+   "id": "dian-lake",
+   "zh": "滇池",
+   "kind": "lake",
+   "fids": [
+    "water-dian-lake"
+   ],
+   "aliases": [
+    "滇池澤"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "史記",
+     "locator": "西南夷列傳",
+     "text": "蹻至滇池，地方三百里，旁平地，肥饒數千里，以兵威定屬楚。",
+     "page": "史記/卷116",
+     "url": "https://zh.wikisource.org/wiki/史記/卷116"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷三十七·葉榆河·注",
+     "text": "葉榆水自邪龍縣東南逕秦臧縣，南與濮水同注滇池澤于連然、雙柏縣也。",
+     "page": "水經注/37",
+     "url": "https://zh.wikisource.org/wiki/水經注/37"
+    }
+   ]
+  },
+  {
+   "id": "yeyu-lake-erhai",
+   "zh": "葉榆澤",
+   "kind": "lake",
+   "fids": [
+    "water-yeyu-lake-erhai"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "水經注",
+     "locator": "卷三十七·葉榆河·注",
+     "text": "縣之東有葉榆澤，葉榆水所鍾而爲此川藪也。",
+     "page": "水經注/37",
+     "url": "https://zh.wikisource.org/wiki/水經注/37"
+    }
+   ]
+  },
+  {
+   "id": "west-sea-qinghai-lake",
+   "zh": "西海（青海）",
+   "kind": "lake",
+   "fids": [
+    "lake-west-sea-qinghai-lake"
+   ],
+   "aliases": [
+    "卑禾羌海"
+   ],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "隋書",
+     "locator": "西域傳·吐谷渾",
+     "text": "青海周迴千餘里，中有小山，其俗至冬輒放牝馬於其上，言得龍種。",
+     "page": "隋書/卷83",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷83"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷二·河水·注",
+     "text": "湟水又東南逕卑禾羌海北，有鹽池。",
+     "page": "水經注/02",
+     "url": "https://zh.wikisource.org/wiki/水經注/02"
+    },
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷二·河水·注",
+     "text": "闞駰曰：縣西有卑禾羌海者也。世謂之青海。",
+     "page": "水經注/02",
+     "url": "https://zh.wikisource.org/wiki/水經注/02"
+    },
+    {
+     "part": "where",
+     "book": "後漢書（四庫全書本）",
+     "locator": "西羌傳",
+     "text": "羌乃去湟中依西海鹽池左右",
+     "page": "後漢書 (四庫全書本)/卷117",
+     "url": "https://zh.wikisource.org/wiki/後漢書_(四庫全書本)/卷117"
+    }
+   ]
+  },
+  {
+   "id": "ruo-river",
+   "zh": "弱水",
+   "kind": "river",
+   "fids": [
+    "river-ruo-river"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "道弱水，至于合藜，餘波入于流沙。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    },
+    {
+     "part": "what",
+     "book": "漢書",
+     "locator": "地理志上·禹貢",
+     "text": "弱水既西，涇屬渭汭。",
+     "page": "漢書/卷028",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷028"
+    }
+   ]
+  },
+  {
+   "id": "juyan-lake",
+   "zh": "居延澤",
+   "kind": "lake",
+   "fids": [
+    "water-juyan-lake"
+   ],
+   "aliases": [
+    "流沙"
+   ],
+   "quotes": [
+    {
+     "part": "name",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·注",
+     "text": "居延澤在其縣故城東北，《尚書》所謂流沙者也。",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷四十·禹貢山水澤地所在·經",
+     "text": "流沙地在張掖居延縣東北，",
+     "page": "水經注/40",
+     "url": "https://zh.wikisource.org/wiki/水經注/40"
+    }
+   ],
+   "events": [
+    "han-guanglu-102"
+   ]
+  },
+  {
+   "id": "min-fujian",
+   "zh": "閩江",
+   "kind": "river",
+   "fids": [
+    "river-min-2"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百·尤溪縣",
+     "text": "雙髻山在縣北與沙縣分界有水出此山由建溪東流入古田縣九龍山下合閩江",
+     "page": "太平寰宇記 (四庫全書本)/全覽4",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽4"
+    },
+    {
+     "part": "course",
+     "book": "資治通鑒（胡三省音注）",
+     "locator": "卷二百八十九·後漢紀四·乾祐三年·胡三省注引薛史",
+     "text": "劍溪上接建溪，下達福唐，亦謂之閩江。",
+     "page": "資治通鑒 (胡三省音注)/卷289",
+     "url": "https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷289"
+    },
+    {
+     "part": "event",
+     "book": "資治通鑑",
+     "locator": "卷二百八十九·後漢紀四·乾祐三年",
+     "text": "文徽信之，遣劍州刺史陳誨將水軍下閩江，文徽自以步騎繼之。會大雨，水漲，誨一夕行七百里，至城下，敗福州兵，執其將馬先進等。",
+     "page": "資治通鑑/卷289",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷289"
+    },
+    {
+     "part": "event",
+     "book": "新五代史",
+     "locator": "卷六十二·南唐世家",
+     "text": "文徽與劍州刺史陳誨下舟閩江趨應之。",
+     "page": "新五代史/卷62",
+     "url": "https://zh.wikisource.org/wiki/新五代史/卷62"
+    }
+   ]
+  },
+  {
+   "id": "zuo",
+   "zh": "左江",
+   "kind": "river",
+   "fids": [
+    "river-zuo"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百六十六·邕州",
+     "text": "左水源從籠州出六百里流入鬱江",
+     "page": "太平寰宇記 (四庫全書本)/全覽6",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽6"
+    },
+    {
+     "part": "course",
+     "book": "方輿勝覽（四庫全書本）",
+     "locator": "卷三十九·邕州·左江",
+     "text": "出源州界至合江鎮與右江水合為一水流入横州號鬱水",
+     "page": "方輿勝覽 (四庫全書本)/全覽2",
+     "url": "https://zh.wikisource.org/wiki/方輿勝覽_(四庫全書本)/全覽2"
+    },
+    {
+     "part": "event",
+     "book": "資治通鑑",
+     "locator": "卷二百五十·唐紀六十六·咸通四年",
+     "text": "南蠻寇左、右江，浸逼邕州。",
+     "page": "資治通鑑/卷250",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷250"
+    },
+    {
+     "part": "name",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百六十六·邕州",
+     "text": "武離水在府西源出上思州五百八十里西流入左江",
+     "page": "太平寰宇記 (四庫全書本)/全覽6",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽6"
+    }
+   ],
+   "differ": [
+    {
+     "note": "左江所出：此從太平寰宇記，左水源從籠州出。方輿勝覽言出源州界。二書所記源地之名不同，未見書言其為一地或二地。",
+     "lead": 0,
+     "others": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "you",
+   "zh": "右江",
+   "kind": "river",
+   "fids": [
+    "river-you",
+    "river-you-2",
+    "river-you-3"
+   ],
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百六十六·邕州",
+     "text": "右水源出西北田州流入鬱江",
+     "page": "太平寰宇記 (四庫全書本)/全覽6",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽6"
+    },
+    {
+     "part": "course",
+     "book": "方輿勝覽（四庫全書本）",
+     "locator": "卷三十九·邕州·右江",
+     "text": "源出峩利州界",
+     "page": "方輿勝覽 (四庫全書本)/全覽2",
+     "url": "https://zh.wikisource.org/wiki/方輿勝覽_(四庫全書本)/全覽2"
+    },
+    {
+     "part": "event",
+     "book": "資治通鑑",
+     "locator": "卷二百五十·唐紀六十六·咸通四年",
+     "text": "南蠻寇左、右江，浸逼邕州。",
+     "page": "資治通鑑/卷250",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷250"
+    }
+   ],
+   "differ": [
+    {
+     "note": "右江所出：此從太平寰宇記，右水源出西北田州。方輿勝覽言源出峩利州界。二書所記源地之名不同，未見書言其為一地或二地。",
+     "lead": 0,
+     "others": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honggou",
+   "zh": "鴻溝",
+   "kind": "canal",
+   "fids": [
+    "river-honggou"
+   ],
+   "from": -359,
+   "to": -202,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "史記",
+     "locator": "河渠書",
+     "text": "滎陽下引河東南為鴻溝，以通宋、鄭、陳、蔡、曹、衛，與濟、汝、淮、泗會。",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    },
+    {
+     "part": "what",
+     "book": "後漢書（四庫全書本）",
+     "locator": "郡國志一·河南尹滎陽",
+     "text": "滎陽有鴻溝水",
+     "page": "後漢書 (四庫全書本)/卷029",
+     "url": "https://zh.wikisource.org/wiki/後漢書_(四庫全書本)/卷029"
+    },
+    {
+     "part": "event",
+     "book": "史記",
+     "locator": "項羽本紀",
+     "text": "項王乃與漢約，中分天下，割鴻溝以西者為漢，鴻溝而東者為楚。",
+     "page": "史記/卷007",
+     "url": "https://zh.wikisource.org/wiki/史記/卷007"
+    }
+   ],
+   "events": [
+    "honggou-203",
+    "qin-wei-225"
+   ]
+  },
+  {
+   "id": "lingqu",
+   "zh": "靈渠",
+   "kind": "canal",
+   "fids": [
+    "river-lingqu"
+   ],
+   "from": -213,
+   "to": 1058,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "what",
+     "book": "續資治通鑑長編",
+     "locator": "卷一百八十八·嘉祐三年",
+     "text": "桂州興安縣有靈渠，北通江、湖，南入海，自秦、漢通舟楫",
+     "page": "續資治通鑑長編/卷188",
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷188"
+    },
+    {
+     "part": "course",
+     "book": "新唐書",
+     "locator": "地理志七上·桂州理定縣·自注",
+     "text": "西十里有靈渠，引灕水，故秦史祿所鑿，後廢。",
+     "page": "新唐書/卷043上",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷043上"
+    },
+    {
+     "part": "event",
+     "book": "淮南子",
+     "locator": "人間訓",
+     "text": "使監祿無以轉餉，又以卒鑿渠而通糧道，以與越人戰",
+     "page": "淮南子/人間訓",
+     "url": "https://zh.wikisource.org/wiki/淮南子/人間訓"
+    }
+   ],
+   "events": [
+    "lingqu-214"
+   ]
+  },
+  {
+   "id": "zhengguo",
+   "zh": "鄭國渠",
+   "kind": "canal",
+   "fids": [
+    "river-zhengguo"
+   ],
+   "from": -245,
+   "to": -220,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "史記",
+     "locator": "河渠書",
+     "text": "乃使水工鄭國閒說秦，令鑿涇水自中山西邸瓠口為渠，并北山東注洛三百餘里，欲以溉田。",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    },
+    {
+     "part": "name",
+     "book": "史記",
+     "locator": "河渠書",
+     "text": "於是關中為沃野，無凶年，秦以富彊，卒并諸侯，因命曰鄭國渠。",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    }
+   ],
+   "events": [
+    "zhengguo-canal-246"
+   ]
+  },
+  {
+   "id": "tongji",
+   "zh": "通濟渠（汴河）",
+   "kind": "canal",
+   "fids": [
+    "river-tongji"
+   ],
+   "from": 605,
+   "to": 1126,
+   "aliases": [
+    "廣濟"
+   ],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "隋書",
+     "locator": "煬帝紀上·大業元年",
+     "text": "辛亥，發河南諸郡男女百餘萬，開通濟渠，自西苑引穀、洛水達于河，自板渚引河通于淮。",
+     "page": "隋書/卷03",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷03"
+    },
+    {
+     "part": "name",
+     "book": "宋史",
+     "locator": "河渠志三·汴河",
+     "text": "汴河，自隋大業初，疏通濟渠，引黃河通淮，至唐，改名廣濟。",
+     "page": "宋史/卷093",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷093"
+    },
+    {
+     "part": "event",
+     "book": "續資治通鑑",
+     "locator": "宋紀九十六·靖康元年",
+     "text": "時虛中聞京師急，馳歸，收拾散卒，得東南軍兵二萬人，以便宜起李邈領之，令駐汴河。",
+     "page": "續資治通鑑/卷096",
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷096"
+    }
+   ],
+   "events": [
+    "tongji-canal"
+   ]
+  },
+  {
+   "id": "yongji",
+   "zh": "永濟渠",
+   "kind": "canal",
+   "fids": [
+    "river-yongji"
+   ],
+   "from": 608,
+   "to": 1049,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "隋書",
+     "locator": "煬帝紀上·大業四年",
+     "text": "四年春正月乙巳，詔發河北諸郡男女百餘萬開永濟渠，引沁水南達于河，北通涿郡。",
+     "page": "隋書/卷03",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷03"
+    },
+    {
+     "part": "event",
+     "book": "宋史",
+     "locator": "河渠志一·皇祐元年",
+     "text": "皇祐元年三月，河合永濟渠注乾寧軍。",
+     "page": "宋史/卷091",
+     "url": "https://zh.wikisource.org/wiki/宋史/卷091"
+    }
+   ],
+   "events": [
+    "yongji-608"
+   ]
+  },
+  {
+   "id": "jiangnan",
+   "zh": "江南河",
+   "kind": "canal",
+   "fids": [
+    "river-jiangnan"
+   ],
+   "from": 610,
+   "to": 610,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "資治通鑑",
+     "locator": "卷一百八十一·隋紀五·大業六年",
+     "text": "敕穿江南河，自京口至餘杭，八百餘里，廣十餘丈，使可通龍舟",
+     "page": "資治通鑑/卷181",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷181"
+    }
+   ]
+  },
+  {
+   "id": "hangou",
+   "zh": "邗溝",
+   "kind": "canal",
+   "fids": [
+    "canal-hangou"
+   ],
+   "from": -485,
+   "to": 605,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "春秋左氏傳",
+     "locator": "哀公九年",
+     "text": "秋．吳城邗．溝通江淮．",
+     "page": "春秋左氏傳/哀公",
+     "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公"
+    },
+    {
+     "part": "event",
+     "book": "資治通鑑",
+     "locator": "卷一百八十·隋紀四·大業元年",
+     "text": "又發淮南民十餘萬開邗溝，自山陽至楊子入江。",
+     "page": "資治通鑑/卷180",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷180"
+    }
+   ],
+   "events": [
+    "cq-wu-hangou-486"
+   ]
+  },
+  {
+   "id": "bianqu-han",
+   "zh": "汴渠",
+   "kind": "canal",
+   "fids": [
+    "canal-bianqu-han"
+   ],
+   "from": 70,
+   "to": 604,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "後漢書",
+     "locator": "顯宗孝明帝紀·永平十二年",
+     "text": "夏四月，遣將作謁者王吳修汴渠，自滎陽至于千乘海口。",
+     "page": "後漢書/卷2",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷2"
+    },
+    {
+     "part": "course",
+     "book": "後漢書",
+     "locator": "顯宗孝明帝紀·永平十三年詔",
+     "text": "今旣築隄理渠，絕水立門，河、汴分流，復其舊迹",
+     "page": "後漢書/卷2",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷2"
+    },
+    {
+     "part": "event",
+     "book": "後漢書",
+     "locator": "顯宗孝明帝紀·永平十三年",
+     "text": "夏四月，汴渠成。",
+     "page": "後漢書/卷2",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷2"
+    }
+   ]
+  },
+  {
+   "id": "caoqu-han",
+   "zh": "漕渠",
+   "kind": "canal",
+   "fids": [
+    "canal-caoqu-han"
+   ],
+   "from": -125,
+   "to": -125,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "史記",
+     "locator": "河渠書·鄭當時言",
+     "text": "引渭穿渠起長安，并南山下，至河三百餘里，徑，易漕，度可令三月罷",
+     "page": "史記/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029"
+    },
+    {
+     "part": "event",
+     "book": "漢書",
+     "locator": "溝洫志",
+     "text": "上以為然，令齊人水工徐伯表，發卒數萬人穿漕渠，三歲而通。",
+     "page": "漢書/卷029",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷029"
+    }
+   ]
+  },
+  {
+   "id": "baigou",
+   "zh": "白溝",
+   "kind": "canal",
+   "fids": [
+    "canal-baigou"
+   ],
+   "from": 204,
+   "to": 607,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷九·淇水·經",
+     "text": "東過內黃縣南，爲白溝，",
+     "page": "水經注/09",
+     "url": "https://zh.wikisource.org/wiki/水經注/09"
+    },
+    {
+     "part": "course",
+     "book": "水經注",
+     "locator": "卷九·淇水·注",
+     "text": "淇水又東北流，謂之白溝，逕雍榆城南。",
+     "page": "水經注/09",
+     "url": "https://zh.wikisource.org/wiki/水經注/09"
+    },
+    {
+     "part": "event",
+     "book": "三國志",
+     "locator": "魏書·武帝紀·建安九年",
+     "text": "遏淇水入白溝以通糧道。",
+     "page": "三國志/卷01",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷01"
+    }
+   ]
+  },
+  {
+   "id": "guangtong",
+   "zh": "廣通渠",
+   "kind": "canal",
+   "fids": [
+    "canal-guangtong"
+   ],
+   "from": 584,
+   "to": 584,
+   "aliases": [],
+   "quotes": [
+    {
+     "part": "course",
+     "book": "資治通鑑",
+     "locator": "卷一百七十六·陳紀十·至德二年",
+     "text": "六月，壬子，詔太子左庶子宇文愷帥水工鑿渠，引渭水，自大興城東至潼關三百餘里，名曰廣通渠。",
+     "page": "資治通鑑/卷176",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷176"
+    },
+    {
+     "part": "event",
+     "book": "隋書",
+     "locator": "高祖紀上·開皇四年",
+     "text": "壬子，開渠，自渭達河以通運漕。",
+     "page": "隋書/卷01",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷01"
+    }
+   ]
+  }
+ ],
+ "left": [
+  {
+   "zh": "紅河",
+   "fids": [
+    "river-hong"
+   ],
+   "why": "今名。所查水經注及正史未見以此名或與此名相繫之古名記此水者，不以記憶比定。"
+  },
+  {
+   "zh": "東江",
+   "fids": [
+    "river-dong",
+    "river-dong-2",
+    "river-dong-3",
+    "river-dong-4",
+    "river-dong-5"
+   ],
+   "why": "所查古籍有宋史記利州東江，水經注溱水注記「東溪亦名東江，又曰始興水」，皆另一水；未見記此水者。"
+  },
+  {
+   "zh": "甌江",
+   "fids": [
+    "river-ou"
+   ],
+   "why": "今名。所查古籍未見此名；元和郡縣圖志記永嘉江，然書中未言即此水，不以記憶比定。"
+  }
+ ],
+ "must": {
+  "chunqiu": [
+   "河水（禹河故道）",
+   "河水（黃河）",
+   "濟水",
+   "淮水",
+   "江水（長江）",
+   "漢水（沔水）",
+   "汾水",
+   "渭水",
+   "洛水",
+   "泗水",
+   "雲夢澤",
+   "大野澤",
+   "震澤（太湖）",
+   "邗溝"
+  ],
+  "zhanguo": [
+   "河水（西漢故道）",
+   "濟水",
+   "漳水",
+   "洛水",
+   "渭水",
+   "涇水",
+   "淮水",
+   "江水（長江）",
+   "漢水（沔水）",
+   "丹水",
+   "汾水",
+   "沁水",
+   "鴻溝",
+   "鄭國渠"
+  ],
+  "qin": [
+   "河水（西漢故道）",
+   "北河",
+   "渭水",
+   "涇水",
+   "江水（長江）",
+   "湘水",
+   "浙江（錢塘江）",
+   "淮水",
+   "濟水",
+   "漢水（沔水）",
+   "洞庭",
+   "鴻溝",
+   "靈渠"
+  ],
+  "xihan": [
+   "河水（西漢故道）",
+   "瓠子決河",
+   "北河",
+   "滇池",
+   "牂柯江（南盤江）",
+   "渭水",
+   "淮水",
+   "江水（長江）",
+   "濟水",
+   "漢水（沔水）",
+   "弱水",
+   "居延澤",
+   "湟水",
+   "漕渠"
+  ],
+  "xin": [
+   "河水（東漢故道）",
+   "河水（西漢故道）",
+   "渭水",
+   "淮水",
+   "江水（長江）",
+   "漢水（沔水）",
+   "濟水",
+   "西海（青海）",
+   "湟水",
+   "洛水"
+  ],
+  "donghan": [
+   "河水（東漢故道）",
+   "汴水（汴渠）",
+   "洛水",
+   "蘭倉水（瀾滄江）",
+   "濟水",
+   "淮水",
+   "江水（長江）",
+   "漢水（沔水）",
+   "渭水",
+   "芍陂",
+   "湘水",
+   "汴渠"
+  ],
+  "tk": [
+   "江水（長江）",
+   "漢水（沔水）",
+   "淯水",
+   "濡須水",
+   "肥水",
+   "巢湖",
+   "芍陂",
+   "瀘水（金沙江）",
+   "渭水",
+   "淮水",
+   "泗水",
+   "洛水",
+   "漳水",
+   "白溝"
+  ],
+  "wj": [
+   "河水（東漢故道）",
+   "洛水",
+   "江水（長江）",
+   "漢水（沔水）",
+   "淮水",
+   "渭水",
+   "汾水",
+   "濟水",
+   "湘水",
+   "沅水"
+  ],
+  "ej": [
+   "肥水",
+   "淮水",
+   "江水（長江）",
+   "漢水（沔水）",
+   "渭水",
+   "河水（東漢故道）",
+   "濟水",
+   "泗水",
+   "洛水",
+   "汴水（汴渠）",
+   "浙江（錢塘江）"
+  ],
+  "nb": [
+   "淮水",
+   "肥水",
+   "江水（長江）",
+   "漢水（沔水）",
+   "渭水",
+   "洛水",
+   "汾水",
+   "河水（東漢故道）",
+   "濟水",
+   "渦水",
+   "潁水",
+   "泗水",
+   "廣通渠"
+  ],
+  "sui": [
+   "汴水（汴渠）",
+   "中瀆水（邗溝）",
+   "淮水",
+   "江水（長江）",
+   "河水（東漢故道）",
+   "洛水",
+   "渭水",
+   "浙江（錢塘江）",
+   "震澤（太湖）",
+   "汾水",
+   "沁水",
+   "大遼水",
+   "馬訾水（鴨綠江）",
+   "通濟渠（汴河）",
+   "永濟渠",
+   "江南河",
+   "邗溝"
+  ],
+  "tang": [
+   "渭水",
+   "河水（東漢故道）",
+   "江水（長江）",
+   "淮水",
+   "汴水（汴渠）",
+   "洛水",
+   "洞庭",
+   "彭蠡澤",
+   "湘水",
+   "贛水",
+   "滇池",
+   "葉榆澤",
+   "西海（青海）",
+   "洮水",
+   "通濟渠（汴河）"
+  ],
+  "wudai": [
+   "河水（東漢故道）",
+   "梁山泊",
+   "淮水",
+   "江水（長江）",
+   "汴水（汴渠）",
+   "洛水",
+   "浙江（錢塘江）",
+   "震澤（太湖）",
+   "漢水（沔水）",
+   "湘水",
+   "閩江"
+  ],
+  "beisong": [
+   "河水（北流）",
+   "河水（東流·二股河）",
+   "河水（東流）",
+   "河水（東漢故道）",
+   "梁山泊",
+   "汴水（汴渠）",
+   "淮水",
+   "江水（長江）",
+   "濟水",
+   "洞庭",
+   "震澤（太湖）",
+   "漳水",
+   "洮水",
+   "左江",
+   "右江",
+   "通濟渠（汴河）"
+  ],
+  "nansong": [
+   "河水（南流奪淮）",
+   "淮水",
+   "江水（長江）",
+   "漢水（沔水）",
+   "梁山泊",
+   "浙江（錢塘江）",
+   "震澤（太湖）",
+   "洞庭",
+   "巢湖",
+   "彭蠡澤",
+   "岷江"
+  ]
+ }
+}
