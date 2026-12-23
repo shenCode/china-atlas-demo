@@ -585,6 +585,18 @@
   "color": "#2a5fb8",
   "kind": "state"
  },
+ "liang-state": {
+  "zh": "梁",
+  "en": "Liang",
+  "color": "#2f8f3a",
+  "kind": "state"
+ },
+ "rui-state": {
+  "zh": "芮",
+  "en": "Rui",
+  "color": "#a8c040",
+  "kind": "state"
+ },
  "yan-state": {
   "zh": "燕",
   "en": "Yan",

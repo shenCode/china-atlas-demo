@@ -1,0 +1,1 @@
+function e(e,{skipReadOnly:t=!1}={}){if(!(e instanceof HTMLElement))return!1;if(e.isContentEditable||e.tagName===`SELECT`)return!0;if(e.tagName!==`TEXTAREA`&&e.tagName!==`INPUT`)return!1;let n=e;return t&&n.readOnly?!1:e.tagName===`TEXTAREA`||![`button`,`checkbox`,`radio`,`range`,`submit`,`color`,`file`].includes(n.type)}export{e as t};
