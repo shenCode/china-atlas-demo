@@ -1,1 +1,0 @@
-function e(e,t){let n={zh:e.zh,en:e.en};for(let[r,i,a]of e.labels??[])t>=r&&(n={zh:i,en:a||i});return n}export{e as t};

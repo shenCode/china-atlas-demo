@@ -1,4 +1,4 @@
-# 華夏歷史輿圖 · Historical Atlas of China
+# 觀史：千古一卷 · Historical Atlas of China
 
 Public copy of the atlas: https://shencode.github.io/china-atlas-demo/
 

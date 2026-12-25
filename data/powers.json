@@ -269,6 +269,12 @@
   "color": "#4a3fb0",
   "kind": "abandoned"
  },
+ "abandoned-zhuya": {
+  "zh": "棄地",
+  "en": "Abandoned commanderies",
+  "color": "#4a3fb0",
+  "kind": "abandoned"
+ },
  "dongjin": {
   "zh": "東晉",
   "en": "Eastern Jin",

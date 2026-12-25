@@ -1,0 +1,1 @@
+function e(e,t){let n={zh:e.zh,en:e.en};for(let[r,i,a]of e.labels??[])t>=r&&(n={zh:i,en:a||i});return n}function t(t,n,r){let i=e(t,n);return i.zh===e(t,r).zh?i:{zh:t.zh,en:t.en}}export{t as n,e as t};

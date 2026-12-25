@@ -1,0 +1,615 @@
+{
+ "_note": "圖中道路為示意。地貌頁引舊籍所記山川、城邑與道路，並非依古籍劃定今日地貌之界。引文據維基文庫原文逐字核對，正文與注文分列。此檔由工具生成，勿手改。",
+ "pages": [
+  {
+   "id": "ziwu-road",
+   "zh": "子午道",
+   "kind": "road",
+   "fids": [
+    "road-ziwu-road"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "高祖本紀·二年·正義",
+     "text": "從雍州入子午道，至漢中，歷漢水而下，",
+     "page": "史記三家註/卷008",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷008"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "元豐九域志（四庫全書本）",
+     "locator": "卷三·京兆府·古跡",
+     "text": "子午關王莽通子午道因置關今廢",
+     "page": "元豐九域志 (四庫全書本)/全覽",
+     "url": "https://zh.wikisource.org/wiki/元豐九域志_(四庫全書本)/全覽"
+    }
+   ],
+   "note": "《史記正義》記「從雍州入子午道，至漢中」。圖中路線為示意。"
+  },
+  {
+   "id": "tangluo-road",
+   "zh": "儻駱道",
+   "kind": "road",
+   "fids": [
+    "road-tangluo-road"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百三十三·興元府·四至八到",
+     "text": "東北至長安取駱谷路六百五十二里取斜谷路九百三十三里",
+     "page": "太平寰宇記 (四庫全書本)/全覽5",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽5"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百三十八·洋州興道縣",
+     "text": "儻谷水一名駱谷水在縣北三十里南注漢水",
+     "page": "太平寰宇記 (四庫全書本)/全覽5",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽5"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "蜀書三·後主傳·劉禪",
+     "text": "姜維復率眾出駱谷，至芒水。",
+     "page": "三國志/卷33",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+     "event": null
+    }
+   ],
+   "note": "圖中路線為示意。所引「儻谷水一名駱谷水」說的是水名，道路則稱「駱谷路」。"
+  },
+  {
+   "id": "baoxie-road",
+   "zh": "褒斜道",
+   "kind": "road",
+   "fids": [
+    "road-baoxie-road"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "史記三家註",
+     "locator": "河渠書第七",
+     "text": "今穿褒斜道，少阪，近四百里；而褒水通沔，斜水通渭，皆可以行船漕。",
+     "page": "史記三家註/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷029"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "史記三家註",
+     "locator": "河渠書第七",
+     "text": "發數萬人作褒斜道五百餘里。",
+     "page": "史記三家註/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷029"
+    }
+   ],
+   "note": "《河渠書》記「褒水通沔，斜水通渭」。圖中路線為示意。"
+  },
+  {
+   "id": "chencang-road",
+   "zh": "陳倉道",
+   "kind": "road",
+   "fids": [
+    "road-chencang-road"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "史記",
+     "locator": "高祖本紀·劉邦",
+     "text": "八月，漢王用韓信之計，從故道還，襲雍王章邯。邯迎擊漢陳倉，雍兵敗，還走；",
+     "page": "史記/卷008",
+     "url": "https://zh.wikisource.org/wiki/史記/卷008",
+     "event": "sanqin-206"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "漢書",
+     "locator": "高帝紀·漢高祖元年",
+     "text": "五月，漢王引兵從故道出襲雍。雍王邯迎擊漢陳倉，雍兵敗，還走；",
+     "page": "漢書/卷001",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷001",
+     "event": null
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "史記",
+     "locator": "淮陰侯列傳",
+     "text": "八月，漢王舉兵東出陳倉，定三秦。",
+     "page": "史記/卷092",
+     "url": "https://zh.wikisource.org/wiki/史記/卷092",
+     "event": null
+    }
+   ],
+   "note": "圖中路線為示意。《史記》記「從故道還」「邯迎擊漢陳倉」，未詳沿途所經。",
+   "events": [
+    "sanqin-206"
+   ],
+   "differ": [
+    {
+     "lead": 0,
+     "others": [
+      1
+     ],
+     "note": "漢王還定三秦，本圖從《史記·高祖本紀》，繫於八月。《漢書·高帝紀》繫於五月。"
+    }
+   ]
+  },
+  {
+   "id": "qishan-road",
+   "zh": "祁山道",
+   "kind": "road",
+   "fids": [
+    "road-qishan-road"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "蜀書五·諸葛亮傳",
+     "text": "九年，亮復出祁山，以木牛運，",
+     "page": "三國志/卷35",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+     "event": "northern-expeditions"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "蜀書三·後主傳·劉禪",
+     "text": "九年春二月，亮復出軍圍祁山，始以木牛運。",
+     "page": "三國志/卷33",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷33",
+     "event": null
+    }
+   ],
+   "note": "圖中路線為示意。所引記「亮復出祁山」，未詳沿途所經。",
+   "events": [
+    "northern-expeditions"
+   ]
+  },
+  {
+   "id": "jinniu-road",
+   "zh": "金牛道",
+   "kind": "road",
+   "fids": [
+    "road-jinniu-road"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元豐九域志（四庫全書本）",
+     "locator": "卷八·三泉縣·古跡",
+     "text": "古跡金牛驛百牢闗嶓冢山",
+     "page": "元豐九域志 (四庫全書本)/全覽",
+     "url": "https://zh.wikisource.org/wiki/元豐九域志_(四庫全書本)/全覽"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百三十五·利州昭化縣",
+     "text": "小劍城去大劍城三十里連山絶險飛閣通衢故謂之劍閣也",
+     "page": "太平寰宇記 (四庫全書本)/全覽5",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽5"
+    }
+   ],
+   "note": "圖中路線為示意。所引分記「金牛驛」與「劍閣」，並未以圖名指稱全程。",
+   "passes": [
+    "pass-jiange"
+   ]
+  },
+  {
+   "id": "yinping-trail",
+   "zh": "陰平道",
+   "kind": "road",
+   "fids": [
+    "road-yinping-trail"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "蜀書五·諸葛亮傳·諸葛瞻",
+     "text": "六年冬，魏征西將軍鄧艾伐蜀，自陰平由景谷道旁入。",
+     "page": "三國志/卷35",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+     "event": null
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百三十四·文州曲水縣·鄧艾故城",
+     "text": "艾遂自隂平道伐蜀此時所築城",
+     "page": "太平寰宇記 (四庫全書本)/全覽5",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽5",
+     "event": null
+    }
+   ],
+   "note": "圖中路線為示意。《三國志》記「自陰平由景谷道旁入」，《太平寰宇記》作「艾遂自隂平道伐蜀」。"
+  },
+  {
+   "id": "guanzhong",
+   "zh": "關中（渭河平原）",
+   "kind": "land",
+   "fids": [
+    "land-guanzhong"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "史記",
+     "locator": "留侯世家·張良",
+     "text": "夫關中左殽函，右隴蜀，沃野千里，南有巴蜀之饒，北有胡苑之利，",
+     "page": "史記/卷055",
+     "url": "https://zh.wikisource.org/wiki/史記/卷055"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "史記",
+     "locator": "項羽本紀·項籍",
+     "text": "關中阻山河四塞，地肥饒，可都以霸。",
+     "page": "史記/卷007",
+     "url": "https://zh.wikisource.org/wiki/史記/卷007"
+    }
+   ],
+   "note": "所引記「關中」形勢，未以圖中平原為界。"
+  },
+  {
+   "id": "hexi",
+   "zh": "河西走廊",
+   "kind": "land",
+   "fids": [
+    "land-hexi"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "史記",
+     "locator": "大宛列傳·張騫死後",
+     "text": "而漢始筑令居以西，初置酒泉郡以通西北國。",
+     "page": "史記/卷123",
+     "url": "https://zh.wikisource.org/wiki/史記/卷123"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "史記",
+     "locator": "大宛列傳·張騫死後",
+     "text": "於是酒泉列亭鄣至玉門矣。",
+     "page": "史記/卷123",
+     "url": "https://zh.wikisource.org/wiki/史記/卷123",
+     "event": "han-jiuquan-yumen-108"
+    },
+    {
+     "part": "event",
+     "layer": "text",
+     "book": "舊唐書",
+     "locator": "肅宗紀·至德一載",
+     "text": "十一月辛亥，河西地震有聲，圮裂廬舍，張掖、酒泉尤甚。",
+     "page": "舊唐書/卷10",
+     "url": "https://zh.wikisource.org/wiki/舊唐書/卷10",
+     "event": null
+    }
+   ],
+   "note": "圖題用今名。所引記「酒泉列亭鄣至玉門」與「張掖、酒泉」，不據以劃定走廊範圍。",
+   "events": [
+    "han-jiuquan-yumen-108"
+   ]
+  },
+  {
+   "id": "hanzhong",
+   "zh": "漢中盆地",
+   "kind": "land",
+   "fids": [
+    "land-hanzhong"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "三國志",
+     "locator": "蜀書五·諸葛亮傳",
+     "text": "亮遺命葬漢中定軍山，因山為墳，",
+     "page": "三國志/卷35",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷35"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "太平寰宇記（四庫全書本）",
+     "locator": "卷一百三十三·興元府南鄭縣",
+     "text": "移南縣理郡西城南臨漢水即今所理",
+     "page": "太平寰宇記 (四庫全書本)/全覽5",
+     "url": "https://zh.wikisource.org/wiki/太平寰宇記_(四庫全書本)/全覽5"
+    }
+   ],
+   "note": "圖題用今名。所引記「漢中定軍山」與南鄭「城南臨漢水」，不據以劃定盆地範圍。"
+  },
+  {
+   "id": "sichuan",
+   "zh": "四川盆地",
+   "kind": "land",
+   "fids": [
+    "land-sichuan"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "河渠書第七·正義",
+     "text": "二江並在益州成都縣界。任豫益州記云『二江者，郫江、流江也』。",
+     "page": "史記三家註/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷029"
+    },
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "輿地廣記（四庫全書本）",
+     "locator": "卷二十九·成都府",
+     "text": "至昭王時李氷為蜀守穿二江行成都中以灌溉土田蜀由此為沃野",
+     "page": "輿地廣記 (四庫全書本)/全覽1",
+     "url": "https://zh.wikisource.org/wiki/輿地廣記_(四庫全書本)/全覽1"
+    }
+   ],
+   "note": "圖題用今名。所引記成都「二江」與灌溉，不據以劃定盆地範圍。"
+  },
+  {
+   "id": "loess",
+   "zh": "黃土高原",
+   "kind": "land",
+   "fids": [
+    "land-loess"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元豐九域志（四庫全書本）",
+     "locator": "卷三·延州膚施",
+     "text": "中膚施一鄉靑化豐林二鎮金明龍門寨安三寨安寨一堡有五龍山伏龍山洛水清水濁涇水",
+     "page": "元豐九域志 (四庫全書本)/全覽",
+     "url": "https://zh.wikisource.org/wiki/元豐九域志_(四庫全書本)/全覽"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "輿地廣記（四庫全書本）",
+     "locator": "卷十四·銀州儒林縣",
+     "text": "唐復立銀州東北有無定河",
+     "page": "輿地廣記 (四庫全書本)/全覽1",
+     "url": "https://zh.wikisource.org/wiki/輿地廣記_(四庫全書本)/全覽1"
+    }
+   ],
+   "note": "圖題用今名。所引記延州、銀州一帶山水，不據以劃定高原範圍。"
+  },
+  {
+   "id": "hetao",
+   "zh": "河套",
+   "kind": "land",
+   "fids": [
+    "land-hetao"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "what",
+     "layer": "text",
+     "book": "漢書",
+     "locator": "匈奴傳下·元帝初即位·侯應議",
+     "text": "臣聞北邊塞至遼東，外有陰山，東西千餘里，草木茂盛，多禽獸，",
+     "page": "漢書/卷094下",
+     "url": "https://zh.wikisource.org/wiki/漢書/卷094下"
+    },
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "蘇秦列傳第九·正義",
+     "text": "河謂黃河，從同州小積石山東北流，至勝州即南流，至華州又東北流，經魏、滄等州入海。",
+     "page": "史記三家註/卷069",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷069"
+    }
+   ],
+   "note": "所引記黃河「至勝州即南流」與陰山形勢，不據以劃定河套範圍。"
+  },
+  {
+   "id": "huabei",
+   "zh": "華北平原",
+   "kind": "land",
+   "fids": [
+    "land-huabei"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "史記三家註",
+     "locator": "河渠書第七·正義",
+     "text": "大陸澤在邢州及趙州界，一名廣河澤，一名鉅鹿澤也。",
+     "page": "史記三家註/卷029",
+     "url": "https://zh.wikisource.org/wiki/史記三家註/卷029"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷十六·相州鄴縣",
+     "text": "濁漳水，在縣北五里。西門豹為鄴令，引漳水以富魏之河內。後史起為鄴令，又引漳水溉鄴，",
+     "page": "元和郡縣圖志/卷16",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷16"
+    }
+   ],
+   "note": "圖題用今名。所引記「大陸澤」與鄴地引漳灌田，不據以劃定平原範圍。"
+  },
+  {
+   "id": "jianghan",
+   "zh": "江漢平原",
+   "kind": "land",
+   "fids": [
+    "land-jianghan"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十七·沔州漢陽縣",
+     "text": "漢水，一名沔水，西自𣿭川縣界流入，漢陽縣因此水為名。",
+     "page": "元和郡縣圖志/卷27",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷27"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷二十七·安州安陸縣",
+     "text": "雲夢澤，在縣南五十里。",
+     "page": "元和郡縣圖志/卷27",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷27"
+    }
+   ],
+   "note": "圖題用今名。所引記漢陽的「漢水」與安陸的「雲夢澤」，不據以劃定平原範圍。"
+  },
+  {
+   "id": "liaoxi",
+   "zh": "遼西走廊",
+   "kind": "land",
+   "fids": [
+    "land-liaoxi"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "輿地廣記（四庫全書本）",
+     "locator": "卷十二·平州石城縣",
+     "text": "有禹貢碣石山秦皇漢武皆登之以望巨海其石碣然而立在海旁故名之",
+     "page": "輿地廣記 (四庫全書本)/全覽1",
+     "url": "https://zh.wikisource.org/wiki/輿地廣記_(四庫全書本)/全覽1"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "輿地廣記（四庫全書本）",
+     "locator": "卷十二·平州石城縣",
+     "text": "有臨渝闗",
+     "page": "輿地廣記 (四庫全書本)/全覽1",
+     "url": "https://zh.wikisource.org/wiki/輿地廣記_(四庫全書本)/全覽1"
+    }
+   ],
+   "note": "圖題用今名。所引記平州石城縣「碣石山」與「臨渝闗」，不據以劃定走廊範圍。",
+   "passes": [
+    "pass-linyu"
+   ]
+  },
+  {
+   "id": "yungui",
+   "zh": "雲貴高原",
+   "kind": "land",
+   "fids": [
+    "land-yungui"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "note",
+     "book": "新唐書",
+     "locator": "地理七下·昆州·自注",
+     "text": "有滇池，在晉寧。",
+     "page": "新唐書/卷043下",
+     "url": "https://zh.wikisource.org/wiki/新唐書/卷043下"
+    }
+   ],
+   "note": "圖題用今名。所引僅記「滇池」所在，不據以劃定高原範圍。"
+  },
+  {
+   "id": "tibet",
+   "zh": "青藏高原",
+   "kind": "land",
+   "fids": [
+    "land-tibet"
+   ],
+   "aliases": [],
+   "ties": [],
+   "quotes": [
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "隋書",
+     "locator": "西域傳·吐谷渾",
+     "text": "都伏俟城，在青海西十五里。",
+     "page": "隋書/卷83",
+     "url": "https://zh.wikisource.org/wiki/隋書/卷83"
+    },
+    {
+     "part": "where",
+     "layer": "text",
+     "book": "元和郡縣圖志",
+     "locator": "卷三十九·鄯州湟水縣",
+     "text": "湟水，名泊河，亦謂之樂都水，出青海東北亂山中，東南流至蘭州西南入黃河。",
+     "page": "元和郡縣圖志/卷39",
+     "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷39"
+    }
+   ],
+   "note": "圖題用今名。所引記「青海」與湟水源流，不據以劃定高原範圍。"
+  }
+ ]
+}
