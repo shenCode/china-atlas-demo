@@ -221,6 +221,18 @@
   "color": "#a8c040",
   "kind": "local"
  },
+ "hou-yin": {
+  "zh": "侯音",
+  "en": "Hou Yin",
+  "color": "#ec7d96",
+  "kind": "local"
+ },
+ "meng-da": {
+  "zh": "孟達",
+  "en": "Meng Da",
+  "color": "#ec7d96",
+  "kind": "local"
+ },
  "nanzhong-rebels": {
   "zh": "南中叛亂",
   "en": "Nanzhong rebels",
