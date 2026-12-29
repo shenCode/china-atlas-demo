@@ -1127,6 +1127,18 @@
   "kind": "state",
   "bloc": "n"
  },
+ "zhang-lin": {
+  "zh": "張林",
+  "en": "Zhang Lin",
+  "color": "#1583a8",
+  "kind": "warlord"
+ },
+ "li-quan": {
+  "zh": "李全",
+  "en": "Li Quan",
+  "color": "#8a35b0",
+  "kind": "warlord"
+ },
  "mongol": {
   "zh": "大蒙古國",
   "en": "Mongol Empire",

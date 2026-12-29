@@ -1,0 +1,1 @@
+import{t as e}from"./powers-BQY6SYyi.js";import{s as t}from"./eras-LOQ3-I3R.js";var n=new Set([`liao`,`mongol`]),r=t;function i(t,i,a,o){let s=n.has(i)&&r[i]?e(r[i],a):t[i];return o===`zh`?s?.zh:s?.en}export{i as t};
