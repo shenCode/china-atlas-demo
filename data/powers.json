@@ -301,6 +301,12 @@
   "kind": "state",
   "bloc": "n"
  },
+ "cao-yi": {
+  "zh": "曹嶷",
+  "en": "Cao Yi",
+  "color": "#1583a8",
+  "kind": "warlord"
+ },
  "later-zhao": {
   "zh": "趙（後趙）",
   "en": "Later Zhao",
@@ -818,6 +824,12 @@
   "en": "Rebels at the end of Sui (detail not entered)",
   "color": "#2f8f3a",
   "kind": "local"
+ },
+ "xu-yuanlang": {
+  "zh": "徐圓朗",
+  "en": "Xu Yuanlang",
+  "color": "#8478e0",
+  "kind": "warlord"
  },
  "steppe-tribes": {
   "zh": "漠北諸部（黠戛斯等）",
